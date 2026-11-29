@@ -1,0 +1,1887 @@
+<!DOCTYPE html>
+<html lang="vi" class="dark scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TUNGSTEN (W - 74) — Nhiệt Độ Nóng Chảy 3.422 °C, Cacbit WC &amp; Ứng Dụng</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter & JetBrains Mono -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        mono: ['JetBrains Mono', 'monospace'],
+                    },
+                    colors: {
+                        slate: {
+                            950: '#020617',
+                        },
+                        w74: {
+                            amber: '#f59e0b',
+                            gold: '#fbbf24',
+                            cyan: '#38bdf8',
+                            blue: '#60a5fa',
+                            indigo: '#818cf8',
+                        }
+                    },
+                    boxShadow: {
+                        'w74-thermal': '0 0 28px rgba(245, 158, 11, 0.34), 0 0 56px rgba(56, 189, 248, 0.16)',
+                        'w74-wc': '0 0 28px rgba(56, 189, 248, 0.32), 0 0 56px rgba(251, 191, 36, 0.16)',
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        /* Lưới tọa độ khoa học mờ trên nền slate-950 */
+        .scientific-grid {
+            background-color: #020617;
+            background-image:
+                linear-gradient(to right, rgba(245, 158, 11, 0.05) 1px, transparent 1px),
+                linear-gradient(to bottom, rgba(56, 189, 248, 0.045) 1px, transparent 1px);
+            background-size: 36px 36px;
+        }
+
+        /* Thẻ kính mờ chuẩn phòng thí nghiệm hiện đại */
+        .glass-card {
+            background: rgba(15, 23, 42, 0.72);
+            backdrop-filter: blur(16px);
+            -webkit-backdrop-filter: blur(16px);
+        }
+    </style>
+</head>
+<body class="scientific-grid text-slate-200 font-sans antialiased selection:bg-amber-500/30 selection:text-amber-200 overflow-x-hidden">
+
+    <!-- Ánh sáng nền hổ phách-vàng kim loại siêu chịu nhiệt & xanh lam-chàm phổ/bức xạ -->
+    <div class="fixed inset-0 pointer-events-none z-0 overflow-hidden">
+        <div class="absolute -top-44 -left-44 w-[32rem] h-[32rem] bg-amber-500/14 rounded-full blur-3xl"></div>
+        <div class="absolute top-1/3 -right-44 w-[36rem] h-[36rem] bg-sky-500/12 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-0 left-1/4 w-[28rem] h-[28rem] bg-indigo-500/10 rounded-full blur-3xl"></div>
+    </div>
+
+    <!-- 1. THANH ĐIỀU HƯỚNG DÍNH PHÍA TRÊN -->
+    <nav class="sticky top-0 z-50 backdrop-blur-xl bg-slate-950/85 border-b border-amber-500/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16 gap-3">
+                <!-- Huy hiệu thương hiệu W-74 · TUNGSTEN -->
+                <a href="#overview" class="flex items-center gap-3 group flex-shrink-0">
+                    <span class="px-2.5 h-9 rounded-xl bg-gradient-to-br from-amber-400 via-yellow-300 to-sky-400 flex items-center justify-center text-slate-950 font-mono font-extrabold text-sm shadow-w74-thermal group-hover:scale-105 transition-transform">
+                        74 W
+                    </span>
+                    <div class="flex flex-col">
+                        <span class="font-bold tracking-wider text-white text-sm sm:text-base leading-none">
+                            W-74 · TUNGSTEN
+                        </span>
+                        <span class="text-[10px] font-mono text-amber-300 tracking-widest mt-0.5">
+                            ¹⁸⁴W (~30,67%) • [Xe] 4f¹⁴ 5d⁴ 6s² • 3.422 °C • WC &amp; WO₃
+                        </span>
+                    </div>
+                </a>
+
+                <!-- Các liên kết cuộn mượt -->
+                <div class="hidden md:flex items-center space-x-5 text-sm font-medium text-slate-300">
+                    <a href="#overview" class="hover:text-amber-300 transition-colors">Tổng quan</a>
+                    <a href="#atom" class="hover:text-sky-300 transition-colors">Mô hình nguyên tử</a>
+                    <a href="#properties" class="hover:text-amber-300 transition-colors">Tính chất &amp; Phổ</a>
+                    <a href="#lab" class="px-3.5 py-1.5 rounded-xl bg-amber-500/15 border border-amber-400/40 text-amber-200 hover:bg-amber-500/25 hover:shadow-w74-thermal transition-all flex items-center gap-1.5">
+                        <i data-lucide="flask-conical" class="w-4 h-4 text-amber-300"></i> Phòng thí nghiệm
+                    </a>
+                    <a href="#applications" class="hover:text-sky-300 transition-colors">Ứng dụng &amp; Trắc nghiệm</a>
+                </div>
+
+                <!-- Nút nhảy nhanh vào phòng thí nghiệm trên thiết bị di động -->
+                <div class="md:hidden">
+                    <a href="#lab" class="px-3 py-1.5 rounded-lg bg-amber-500/15 border border-amber-400/40 text-amber-200 text-xs font-mono">
+                        Lab W-74
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 2. HERO SECTION & THẺ TUẦN HOÀN TƯƠNG TÁC W - 74 -->
+    <header id="overview" class="relative z-10 pt-10 pb-16 sm:pt-16 sm:pb-24 border-b border-slate-800/80 scroll-mt-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-center">
+
+                <!-- Nội dung giới thiệu & các thẻ chỉ số chuẩn của Vonfram -->
+                <div class="lg:col-span-8 space-y-6">
+                    <div class="inline-flex flex-wrap items-center gap-2 px-3.5 py-1.5 rounded-full glass-card border border-amber-500/35 text-xs font-mono">
+                        <span class="w-2 h-2 rounded-full bg-amber-400 animate-pulse"></span>
+                        <span class="text-amber-300">Kim loại chuyển tiếp · Nhóm 6 · Chu kỳ 6</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-yellow-300">NÓNG CHẢY CAO NHẤT (~3.422 °C)</span>
+                        <span class="text-slate-600">•</span>
+                        <span class="text-sky-300">KHỐI LƯỢNG RIÊNG ~19,25 g/cm³</span>
+                    </div>
+
+                    <h1 class="text-3xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight text-white leading-tight">
+                        <span class="bg-clip-text text-transparent bg-gradient-to-r from-amber-300 via-yellow-200 to-sky-300">
+                            Tungsten / Vonfram (W)
+                        </span>
+                        <span class="block text-xl sm:text-3xl lg:text-4xl font-semibold text-slate-300 mt-2">
+                            Nhiệt độ nóng chảy ~3.422 °C cao nhất trong các kim loại nguyên chất, cacbit WC &amp; bức xạ nhiệt
+                        </span>
+                    </h1>
+
+                    <p class="text-slate-300/90 text-base sm:text-lg max-w-2xl leading-relaxed">
+                        Vonfram (số nguyên tử <span class="font-mono text-amber-300 font-semibold">Z = 74</span>, nguyên tử khối chuẩn <span class="font-mono text-white font-semibold">~183,84 u</span>, cấu hình electron <span class="font-mono text-amber-300 font-semibold">[Xe] 4f¹⁴ 5d⁴ 6s²</span>) là kim loại chuyển tiếp Nhóm 6, Chu kỳ 6 nổi bật với <strong class="text-amber-300">nhiệt độ nóng chảy ~3.422 °C</strong> (cao nhất trong mọi kim loại nguyên chất), <strong class="text-yellow-300">nhiệt độ sôi ~5.555 °C</strong>, <strong class="text-sky-300">khối lượng riêng ~19,25 g/cm³</strong> (xấp xỉ vàng và urani), cùng các đồng vị bền tiêu biểu <span class="font-mono text-white">¹⁸⁴W (~30,67%)</span>, <span class="font-mono text-white">¹⁸⁶W (~28,43%)</span>, <span class="font-mono text-white">¹⁸²W (~26,50%)</span> và <span class="font-mono text-white">¹⁸³W (~14,31%)</span>.
+                    </p>
+
+                    <!-- Nút hành động -->
+                    <div class="flex flex-wrap gap-4 pt-1">
+                        <a href="#lab" class="px-6 py-3.5 rounded-xl bg-gradient-to-r from-amber-400 via-yellow-300 to-sky-400 text-slate-950 font-bold text-sm sm:text-base shadow-w74-thermal hover:scale-[1.02] transition-all flex items-center gap-2">
+                            <i data-lucide="flask-conical" class="w-4 h-4"></i> Mở Phòng Thí Nghiệm (Nhiệt 3.422 °C &amp; WC–Co)
+                        </a>
+                        <a href="#atom" class="px-6 py-3.5 rounded-xl glass-card border border-sky-400/40 hover:border-sky-400 text-sky-200 font-semibold text-sm sm:text-base transition-all flex items-center gap-2">
+                            <i data-lucide="atom" class="w-4 h-4 text-sky-400"></i> Mô Hình Nguyên Tử ¹⁸⁴W
+                        </a>
+                    </div>
+
+                    <!-- Các ô thông số chuẩn của Vonfram -->
+                    <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-2.5 pt-4">
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nguyên tử khối</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-amber-300 mt-1.5">~183,84 u</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Z = 74 · Nhóm 6 CK 6</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Cấu hình e⁻</div>
+                            <div class="text-[11px] font-mono font-extrabold text-sky-300 mt-1.5">[Xe] 4f¹⁴ 5d⁴ 6s²</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">K:2 L:8 M:18 N:32 O:12 P:2</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-sky-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Khối lượng riêng</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-sky-300 mt-1.5">~19,25 g/cm³</div>
+                            <div class="text-[10px] text-sky-200/80 mt-0.5">Rất nặng / đậm đặc</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nhiệt độ nóng chảy</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-amber-300 mt-1.5">~3.422 °C</div>
+                            <div class="text-[10px] text-amber-200/80 mt-0.5">Cao nhất kim loại thuần</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-amber-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Nhiệt độ sôi</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-yellow-300 mt-1.5">~5.555 °C</div>
+                            <div class="text-[10px] text-slate-400 mt-0.5">Chịu nhiệt cực đỉnh</div>
+                        </div>
+                        <div class="p-3 rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/40 transition-colors">
+                            <div class="text-[10px] font-mono text-slate-400 uppercase">Đồng vị tiêu biểu</div>
+                            <div class="text-xs sm:text-sm font-mono font-extrabold text-white mt-1.5">¹⁸⁴W ~30,67%</div>
+                            <div class="text-[10px] text-sky-300 mt-0.5">¹⁸⁶W ~28,43% · ¹⁸²W ~26,50% · ¹⁸³W ~14,31%</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Thẻ nguyên tố tuần hoàn tương tác W - 74 -->
+                <div class="lg:col-span-4 flex justify-center lg:justify-end">
+                    <div id="w74PeriodicCard" role="button" tabindex="0"
+                        title="Nhấp để chuyển đổi giữa Chế độ A: Nhiệt độ cực cao & Dây tóc / Vòi phun (W⁰ / 3.422 °C) và Chế độ B: Cacbit Vonfram WC & Hợp chất (W⁴⁺ / W⁶⁺)"
+                        class="relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-amber-400/65 shadow-w74-thermal transition-all duration-500 hover:scale-[1.02]">
+
+                        <div class="flex justify-between items-start">
+                            <span id="cardZ74" class="font-mono text-4xl font-extrabold text-amber-300 transition-colors">74</span>
+                            <div class="text-right">
+                                <span id="cardModeBadge74" class="inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-200 font-mono text-[11px] border border-amber-400/40 transition-all">
+                                    Nhiệt độ cực cao &amp; Dây tóc / Vòi phun (W⁰ / 3.422 °C)
+                                </span>
+                                <div class="text-xs font-mono text-slate-400 mt-1.5">2, 8, 18, 32, 12, 2 • Nhóm 6 CK 6</div>
+                            </div>
+                        </div>
+
+                        <div class="my-6 text-center">
+                            <div id="cardSymbolW74" class="text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-amber-200 to-sky-300 drop-shadow-[0_0_20px_rgba(245,158,11,0.65)] transition-all duration-500">
+                                W
+                            </div>
+                            <div class="text-xl font-bold tracking-widest text-white uppercase mt-2">
+                                Tungsten / Vonfram
+                            </div>
+                            <div id="cardSub74" class="text-xs font-mono text-amber-300 mt-1.5">
+                                Nóng chảy ~3.422 °C • Sôi ~5.555 °C • ~19,25 g/cm³
+                            </div>
+                        </div>
+
+                        <div class="pt-4 border-t border-slate-800 flex justify-between items-center font-mono text-xs">
+                            <div>
+                                <span class="text-slate-400 block text-[10px]">Nguyên tử khối</span>
+                                <span class="text-white font-bold text-sm">~183,84 u</span>
+                            </div>
+                            <div class="text-right">
+                                <span class="text-slate-400 block text-[10px]">Chế độ hiển thị</span>
+                                <span id="cardMeta74" class="text-amber-300 font-bold text-sm">W⁰ / 3.422 °C • ¹⁸⁴W ~30,67%</span>
+                            </div>
+                        </div>
+
+                        <div class="mt-3 text-center text-[11px] font-mono text-slate-400">
+                            <i data-lucide="repeat" class="w-3.5 h-3.5 inline mr-1 text-amber-400"></i> Nhấp thẻ để đổi Chế độ A (W⁰ / 3.422 °C) / Chế độ B (Cacbit WC &amp; W⁴⁺/W⁶⁺)
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </header>
+
+    <!-- NỘI DUNG CHÍNH -->
+    <main class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-14 space-y-24">
+
+        <!-- SECTION 2 (#atom) — MÔ HÌNH NGUYÊN TỬ ¹⁸⁴W TƯƠNG TÁC (HTML5 CANVAS) -->
+        <section id="atom" class="scroll-mt-20">
+            <div class="flex flex-col md:flex-row md:items-end justify-between mb-6 gap-4">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full bg-gradient-to-b from-amber-400 to-sky-400 shadow-w74-thermal"></span>
+                        Mô Hình Nguyên Tử Vonfram-184 (¹⁸⁴W) Tương Tác
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Hạt nhân đồng vị bền phổ biến nhất <span class="text-amber-300 font-mono">¹⁸⁴W (~30,67%)</span> gồm <span class="text-amber-400 font-mono">74 proton</span> và <span class="text-slate-200 font-mono">110 neutron</span> dao động nhiệt nhẹ tại tâm, bao quanh bởi <span class="text-sky-300 font-mono">74 electron</span> trên 6 lớp vỏ (<span class="font-mono text-white">K:2, L:8, M:18, N:32, O:12, P:2</span>), làm nổi bật các electron hóa trị <span class="font-mono text-sky-300">5d⁴</span> và <span class="font-mono text-amber-300">6s²</span> nằm ngoài phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> đã lấp đầy.
+                    </p>
+                </div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-mono text-slate-300 glass-card px-3.5 py-2 rounded-xl border border-slate-800">
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-amber-400 inline-block"></span> Proton (74)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-slate-200 inline-block"></span> Neutron (110)</span>
+                    <span class="flex items-center gap-1.5"><span class="w-2.5 h-2.5 rounded-full bg-sky-400 inline-block shadow-[0_0_8px_#38bdf8]"></span> Hóa trị 5d⁴ &amp; 6s²</span>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 glass-card border border-slate-800 rounded-3xl p-4 sm:p-6">
+                <!-- Khung Canvas Nguyên tử W-184 -->
+                <div class="lg:col-span-8 relative rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden flex items-center justify-center min-h-[420px] sm:min-h-[520px]" id="w74-atom-wrapper">
+                    <canvas id="w74AtomCanvas" class="w-full h-full block"></canvas>
+
+                    <!-- HUD thông tin nguyên tử -->
+                    <div class="absolute top-3 left-3 pointer-events-none font-mono text-[11px] sm:text-xs bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 space-y-0.5">
+                        <div class="text-slate-300">HẠT NHÂN: <span class="text-amber-300">¹⁸⁴W (74p + 110n) • ~30,67%</span></div>
+                        <div id="w74ValenceHud" class="text-sky-300">HÓA TRỊ 5d⁴ &amp; 6s² (NGOÀI 4f¹⁴) • XUNG NHIỆT &amp; PHOTON: ĐANG BẬT</div>
+                    </div>
+                </div>
+
+                <!-- Bảng điều khiển & bảng phân bố từng lớp vỏ tương tác -->
+                <div class="lg:col-span-4 flex flex-col justify-between space-y-4 bg-slate-900/90 p-5 rounded-2xl border border-slate-800">
+                    <div class="space-y-3.5">
+                        <div class="flex items-center justify-between border-b border-slate-800 pb-2.5">
+                            <h3 class="font-bold text-white text-lg flex items-center gap-2">
+                                <i data-lucide="sliders" class="w-4 h-4 text-amber-400"></i> Điều Khiển Nguyên Tử
+                            </h3>
+                            <div class="flex items-center gap-1.5">
+                                <button type="button" id="w74PulseBtn" title="Kích hoạt xung nhiệt &amp; photon"
+                                    class="px-2.5 py-1.5 rounded-xl bg-amber-500/20 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold hover:bg-amber-500/30 transition-all flex items-center gap-1 cursor-pointer">
+                                    <i data-lucide="zap" class="w-3.5 h-3.5 text-amber-300"></i>
+                                    <span>Xung nhiệt &amp; photon</span>
+                                </button>
+                                <button type="button" id="w74PlayPauseBtn"
+                                    class="px-3 py-1.5 rounded-xl bg-sky-500/20 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold hover:bg-sky-500/30 transition-all flex items-center gap-1.5 cursor-pointer">
+                                    <i id="w74PlayPauseIcon" data-lucide="pause" class="w-3.5 h-3.5"></i>
+                                    <span id="w74PlayPauseText">Tạm dừng</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Thanh trượt tốc độ quay -->
+                        <div>
+                            <div class="flex justify-between text-sm mb-1.5">
+                                <label for="w74SpeedSlider" class="text-slate-300 font-medium">Tốc độ quay electron</label>
+                                <span id="w74SpeedValue" class="font-mono text-amber-400 font-bold">1.0x</span>
+                            </div>
+                            <input type="range" id="w74SpeedSlider" min="0.1" max="3" step="0.1" value="1"
+                                class="w-full h-2 bg-slate-800 rounded-lg appearance-none cursor-pointer accent-amber-400">
+                        </div>
+
+                        <!-- Bật/tắt đường quỹ đạo -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Đường quỹ đạo</div>
+                                <div class="text-[11px] text-slate-400">6 lớp vỏ K → P</div>
+                            </div>
+                            <button type="button" id="toggleW74OrbitsBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-amber-400 transition-colors duration-200">
+                                <span id="toggleW74OrbitsKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Bật/tắt làm nổi bật hóa trị 5d⁴ & 6s² và xung nhiệt & photon -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-sky-500/30">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Hóa trị 5d⁴ &amp; 6s² + Xung nhiệt &amp; photon</div>
+                                <div class="text-[11px] text-slate-400">Ngoài phân lớp 4f¹⁴ bão hòa</div>
+                            </div>
+                            <button type="button" id="toggleW74ValenceBtn" aria-pressed="true"
+                                class="relative inline-flex h-6 w-11 flex-shrink-0 cursor-pointer rounded-full border-2 border-transparent bg-sky-400 transition-colors duration-200">
+                                <span id="toggleW74ValenceKnob" class="pointer-events-none inline-block h-5 w-5 transform rounded-full bg-slate-950 shadow transition duration-200 translate-x-5"></span>
+                            </button>
+                        </div>
+
+                        <!-- Chuyển phép chiếu 2D / 3D -->
+                        <div class="flex items-center justify-between p-2.5 rounded-xl bg-slate-950 border border-slate-800">
+                            <div>
+                                <div class="text-xs sm:text-sm font-semibold text-white">Phép chiếu 2D / 3D</div>
+                                <div class="text-[11px] text-slate-400">Mặt phẳng hoặc góc nghiêng 3D</div>
+                            </div>
+                            <button type="button" id="toggleW743DBtn"
+                                class="px-3 py-1 rounded-lg bg-indigo-500/20 border border-indigo-400/40 text-indigo-200 font-mono text-xs font-bold hover:bg-indigo-500/30 transition-all cursor-pointer">
+                                Phép chiếu: 3D
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Bảng phân bố từng lớp vỏ tương tác (K:2, L:8, M:18, N:32, O:12, P:2) -->
+                    <div class="p-3.5 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-2.5">
+                        <div class="flex justify-between items-center text-xs font-mono">
+                            <span class="text-slate-400 uppercase">Phân bố từng lớp vỏ</span>
+                            <span class="text-sky-300 font-bold">4f¹⁴ 5d⁴ 6s² • Tổng 74 e⁻</span>
+                        </div>
+                        <div class="grid grid-cols-3 sm:grid-cols-6 gap-1.5 text-center font-mono">
+                            <button type="button" data-w-shell="K"
+                                class="w-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-amber-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">K (n=1)</div>
+                                <div class="text-xs font-bold text-white">2</div>
+                            </button>
+                            <button type="button" data-w-shell="L"
+                                class="w-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-amber-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">L (n=2)</div>
+                                <div class="text-xs font-bold text-white">8</div>
+                            </button>
+                            <button type="button" data-w-shell="M"
+                                class="w-shell-btn p-1.5 rounded-lg bg-slate-900 border border-slate-800 hover:border-amber-400/60 transition-all cursor-pointer">
+                                <div class="text-[9px] text-slate-400">M (n=3)</div>
+                                <div class="text-xs font-bold text-white">18</div>
+                            </button>
+                            <button type="button" data-w-shell="N"
+                                class="w-shell-btn p-1.5 rounded-lg bg-indigo-950/60 border border-indigo-400/50 hover:border-indigo-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-indigo-300">N (4f¹⁴)</div>
+                                <div class="text-xs font-bold text-indigo-200">32</div>
+                            </button>
+                            <button type="button" data-w-shell="O"
+                                class="w-shell-btn p-1.5 rounded-lg bg-sky-950/60 border border-sky-400/50 hover:border-sky-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-sky-300">O (5d⁴)</div>
+                                <div class="text-xs font-bold text-sky-200">12</div>
+                            </button>
+                            <button type="button" data-w-shell="P"
+                                class="w-shell-btn p-1.5 rounded-lg bg-amber-950/60 border border-amber-400/50 hover:border-amber-300 transition-all cursor-pointer">
+                                <div class="text-[9px] text-amber-300">P (6s²)</div>
+                                <div class="text-xs font-bold text-amber-200">2</div>
+                            </button>
+                        </div>
+                        <div id="w74ShellDetail" class="text-[11px] text-slate-300 font-sans pt-1 bg-slate-900/70 p-2.5 rounded-xl border border-slate-800/80">
+                            <strong class="text-sky-300 font-mono">Lớp O (n=5 • 12 e⁻ — 5s² 5p⁶ 5d⁴):</strong> Bốn electron <span class="font-mono text-sky-300">5d⁴</span> cùng cặp <span class="font-mono text-amber-300">6s²</span> tạo nên liên kết kim loại đa hóa trị rất mạnh (giúp nóng chảy tới <span class="font-mono text-amber-300">~3.422 °C</span>) và trạng thái oxi hóa tới +6 (như trong <span class="font-mono text-yellow-300">WO₃ / WO₄²⁻</span>) ngay sau phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> bão hòa (nhấp hoặc di chuột vào K, L, M, N, O, P).
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 3 (#properties) — LỊCH SỬ, TÍNH CHẤT, TRẠNG THÁI OXI HÓA & BIỂU ĐỒ PHỔ / QUANG HỌC (200–800 nm) -->
+        <section id="properties" class="scroll-mt-20 space-y-10">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+                <!-- Lịch sử phát hiện: Scheele (1781), Bergman & anh em de Elhuyar (1783) -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-amber-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400">
+                                <i data-lucide="compass" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Lịch Sử Phát Hiện: Scheele (1781) &amp; Anh Em de Elhuyar (1783)</h2>
+                                <p class="text-xs font-mono text-slate-400">Carl Wilhelm Scheele • Torbern Bergman • Juan José &amp; Fausto Elhuyar • Wolfram &amp; Tungsten</p>
+                            </div>
+                        </div>
+
+                        <div class="space-y-3.5 text-sm text-slate-300 leading-relaxed">
+                            <p>
+                                Năm <strong class="text-amber-300">1781</strong>, nhà hóa học <strong class="text-white">Carl Wilhelm Scheele</strong> (cùng dự đoán/nhận định liên quan từ <strong class="text-sky-300">Torbern Bergman</strong>) thu được axit vonframic (tungstic acid) từ khoáng vật scheelite (canxi vonframat) và nhận ra sự tồn tại của một oxit kim loại mới.
+                            </p>
+                            <p>
+                                Đến năm <strong class="text-amber-300">1783</strong>, hai anh em nhà hóa học Tây Ban Nha <strong class="text-white">Juan José và Fausto Elhuyar</strong> cô lập thành công kim loại vonfram từ khoáng vật <strong class="text-sky-300">wolframite</strong>. Tên gọi <strong class="text-amber-300">tungsten</strong> bắt nguồn từ tiếng Thụy Điển nghĩa là <em>"đá nặng"</em> (<em>tung sten</em>), trong khi ký hiệu <strong class="font-mono text-white">W</strong> xuất phát từ <strong class="text-sky-300">wolfram</strong>.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="mt-5 p-3.5 rounded-2xl bg-amber-950/35 border border-amber-400/25 text-xs text-amber-200 flex items-center gap-2.5">
+                        <i data-lucide="flame" class="w-4 h-4 text-amber-300 flex-shrink-0"></i>
+                        <span><strong>Liên kết kim loại d cực bền:</strong> Cấu hình [Xe] 4f¹⁴ 5d⁴ 6s² tạo liên kết cộng hóa trị-kim loại bền vững, đưa điểm nóng chảy lên ~3.422 °C và điểm sôi ~5.555 °C.</span>
+                    </div>
+                </div>
+
+                <!-- Bảng tính chất & đồng vị tiêu biểu -->
+                <div class="lg:col-span-6 rounded-3xl glass-card border border-slate-800 hover:border-sky-400/40 p-6 sm:p-7 transition-all flex flex-col justify-between">
+                    <div>
+                        <div class="flex items-center gap-3 mb-4">
+                            <div class="w-11 h-11 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400">
+                                <i data-lucide="layers" class="w-5 h-5"></i>
+                            </div>
+                            <div>
+                                <h2 class="text-xl sm:text-2xl font-bold text-white">Tính Chất Vật Lý, Hóa Học &amp; Đồng Vị</h2>
+                                <p class="text-xs font-mono text-slate-400">Kim loại chuyển tiếp Nhóm 6 · Chu kỳ 6 • Cấu trúc lập phương tâm khối (BCC)</p>
+                            </div>
+                        </div>
+
+                        <ul class="space-y-2.5 text-sm">
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Số nguyên tử &amp; Nguyên tử khối</span>
+                                <span class="font-mono font-bold text-amber-300">Z = 74 • ~183,84 u</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Cấu hình electron</span>
+                                <span class="font-mono font-bold text-sky-300">[Xe] 4f¹⁴ 5d⁴ 6s² (2,8,18,32,12,2)</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Khối lượng riêng • Nóng chảy / Sôi</span>
+                                <span class="font-mono font-bold text-yellow-300">~19,25 g/cm³ • ~3.422 / ~5.555 °C</span>
+                            </li>
+                            <li class="flex justify-between py-2 border-b border-slate-800/80">
+                                <span class="text-slate-400">Đồng vị tiêu biểu</span>
+                                <span class="font-mono font-bold text-white">¹⁸⁴W ~30,67% • ¹⁸⁶W ~28,43% • ¹⁸²W ~26,50% • ¹⁸³W ~14,31%</span>
+                            </li>
+                            <li class="flex justify-between py-2">
+                                <span class="text-slate-400">Trạng thái oxi hóa &amp; hợp chất</span>
+                                <span class="font-semibold text-slate-200 text-right">W⁰ bền nhiệt; cacbit WC siêu cứng; W⁶⁺ (WO₃ / WO₄²⁻ vàng chanh, quang sắc/điện sắc)</span>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="mt-5 pt-3 border-t border-slate-800 text-xs text-slate-400 flex items-center justify-between font-mono">
+                        <span>Nhóm 6 · Chu kỳ 6 • BCC</span>
+                        <span class="text-sky-300">Dải phổ khảo sát: 200 – 800 nm</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Tab so sánh trạng thái/hợp chất + Biểu đồ đáp ứng phổ / quang học (200–800 nm) -->
+            <div class="rounded-3xl glass-card border border-amber-500/30 p-6 sm:p-8 shadow-w74-thermal space-y-8">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-wider text-amber-400">Trạng thái &amp; hợp chất vonfram • Đáp ứng phổ UV–Khả kiến–NIR (200–800 nm)</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            W⁰ ([Xe] 4f¹⁴ 5d⁴ 6s²), Cacbit Vonfram WC &amp; Hợp Chất W⁶⁺ (WO₃ / WO₄²⁻)
+                        </h3>
+                    </div>
+
+                    <div class="inline-flex flex-wrap rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start gap-1">
+                        <button type="button" id="btnWTabMetal"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer">
+                            W⁰ [Xe] 4f¹⁴ 5d⁴ 6s²
+                        </button>
+                        <button type="button" id="btnWTabWc"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer">
+                            Cacbit Vonfram WC
+                        </button>
+                        <button type="button" id="btnWTabW6"
+                            class="px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-yellow-300 hover:text-white transition-all cursor-pointer">
+                            W⁶⁺ (WO₃ / WO₄²⁻)
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+                    <!-- Cột mô tả trạng thái & hợp chất -->
+                    <div class="lg:col-span-5 space-y-4">
+                        <div class="flex items-center gap-3">
+                            <span id="wStateSwatch" class="w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all"></span>
+                            <span id="wStateBadge" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold">
+                                W⁰ [Xe] 4f¹⁴ 5d⁴ 6s² • Nóng chảy ~3.422 °C • ~19,25 g/cm³
+                            </span>
+                        </div>
+
+                        <h4 id="wStateTitle" class="text-xl font-bold text-white">
+                            Kim Loại Vonfram (W⁰) — Nóng Chảy ~3.422 °C &amp; Phát Xạ Nhiệt Mạnh
+                        </h4>
+
+                        <p id="wStateDesc" class="text-sm text-slate-300 leading-relaxed">
+                            Vonfram nguyên chất (<strong class="text-amber-300">W⁰</strong>) giữ vững độ bền cơ học ở nhiệt độ cực cao (<strong class="font-mono text-amber-300">~3.422 °C</strong> nóng chảy, <strong class="font-mono text-yellow-300">~5.555 °C</strong> sôi), có khối lượng riêng <strong class="font-mono text-sky-300">~19,25 g/cm³</strong> và phản xạ/bức xạ mạnh qua dải khả kiến và cận hồng ngoại.
+                        </p>
+
+                        <div class="p-4 rounded-2xl bg-slate-950/90 border border-slate-800 space-y-1.5 text-xs font-mono">
+                            <div class="text-slate-400">Đặc trưng vật lý - hóa học:</div>
+                            <div id="wStateHighlight" class="text-amber-300 font-bold text-sm">Nóng chảy ~3.422 °C cao nhất kim loại thuần • Bền nhiệt vượt trội</div>
+                            <div id="wStateNote" class="text-slate-400 font-sans pt-1">
+                                Trong chân không hoặc khí trơ, dây tóc và bia vonfram chịu được tải nhiệt lớn trước khi hóa hơi đáng kể.
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Biểu đồ đáp ứng phổ / quang học vùng 200–800 nm hỗ trợ di chuột hover -->
+                    <div class="lg:col-span-7 rounded-2xl bg-slate-950 border border-slate-800 p-4 sm:p-5 space-y-3">
+                        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                            <div>
+                                <div class="text-xs font-mono font-bold text-white">BIỂU ĐỒ ĐÁP ỨNG PHỔ &amp; QUANG HỌC (200 – 800 nm)</div>
+                                <div id="wSpecHoverReadout" class="text-[11px] font-mono text-sky-300 mt-0.5">
+                                    Di chuột (hover) qua biểu đồ để xem bước sóng (nm), vùng phổ &amp; giải thích vật lý
+                                </div>
+                            </div>
+                            <span id="wSpecModeTag" class="px-2.5 py-1 rounded-lg bg-amber-500/15 border border-amber-400/35 text-amber-200 font-mono text-[11px] self-start sm:self-auto">
+                                Phản xạ &amp; bức xạ W⁰ (200–800 nm)
+                            </span>
+                        </div>
+                        <canvas id="wSpectrumCanvas" class="w-full h-56 sm:h-64 block cursor-crosshair"></canvas>
+                        <div class="flex flex-wrap justify-between text-[11px] font-mono text-slate-400 pt-1">
+                            <span id="wCurveLegend" class="text-amber-300 font-bold">● Đường liền: Hệ số phản xạ quang học tương đối của W⁰</span>
+                            <span class="text-sky-300">● Di chuột (hover) để xem nm, vùng phổ &amp; giải thích</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 4 (#lab) — PHÒNG THÍ NGHIỆM TƯƠNG TÁC HAI CHẾ ĐỘ -->
+        <section id="lab" class="scroll-mt-20">
+            <div class="rounded-3xl bg-gradient-to-br from-slate-900/95 via-slate-900/90 to-amber-950/30 glass-card border border-amber-500/35 p-6 sm:p-10 shadow-w74-thermal">
+                <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div class="max-w-3xl">
+                        <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-amber-950/90 border border-amber-400/40 text-amber-300 text-xs font-mono mb-2.5">
+                            <i data-lucide="flask-conical" class="w-3.5 h-3.5"></i> PHÒNG THÍ NGHIỆM TƯƠNG TÁC VONFRAM (W - 74)
+                        </div>
+                        <h2 class="text-2xl sm:text-3xl font-bold text-white">
+                            Giới Hạn Nhiệt Độ &amp; Bức Xạ Nhiệt Vonfram (300 °C – 3.422 °C) | Cacbit Vonfram (WC–Co) &amp; Mài Mòn / Cắt Gọt
+                        </h2>
+                        <p class="text-slate-300 text-sm sm:text-base mt-1.5">
+                            Chuyển đổi giữa <strong class="text-amber-300">Chế độ A: Giới hạn nhiệt độ &amp; Bức xạ nhiệt Vonfram (300 °C – 3.422 °C)</strong> (điều chỉnh nhiệt độ, dòng điện / mật độ công suất dây tóc hoặc bia và chế độ bức xạ để quan sát sự dịch chuyển màu phát sáng, bước sóng đỉnh vật đen <span class="font-mono text-sky-300">λ_max</span> theo định luật Wien và biên độ tới điểm nóng chảy <span class="font-mono text-amber-300">~3.422 °C</span>) và <strong class="text-sky-300">Chế độ B: Cacbit Vonfram (WC–Co) &amp; Mài mòn / Gia công cắt gọt</strong>.
+                        </p>
+                    </div>
+
+                    <!-- Bộ chuyển đổi 2 chế độ phòng thí nghiệm -->
+                    <div class="inline-flex rounded-2xl bg-slate-950 p-1.5 border border-slate-800 self-start">
+                        <button type="button" id="btnWLabA"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 shadow-w74-thermal transition-all cursor-pointer">
+                            Chế độ A: Nhiệt &amp; Bức xạ (300–3.422 °C)
+                        </button>
+                        <button type="button" id="btnWLabB"
+                            class="px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer">
+                            Chế độ B: Cacbit WC–Co &amp; Cắt gọt
+                        </button>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 pt-6 items-stretch">
+                    <!-- Cột điều khiển & thông số -->
+                    <div class="lg:col-span-5 flex flex-col justify-between space-y-5">
+
+                        <!-- Bảng điều khiển Chế độ A: Giới hạn nhiệt độ & Bức xạ nhiệt (300 °C – 3.422 °C) -->
+                        <div id="wThermalPanel" class="bg-slate-950/90 p-5 rounded-2xl border border-amber-500/30 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="wTempSlider" class="text-sm font-semibold text-white">Nhiệt độ làm việc (300 – 3.422 °C):</label>
+                                    <span id="wTempValue" class="text-xl font-mono font-extrabold text-amber-300">2.450 °C</span>
+                                </div>
+                                <input type="range" id="wTempSlider" min="300" max="3422" step="2" value="2450"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-amber-400 to-rose-500 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="wCurrentSlider" class="text-sm font-semibold text-white">Dòng gia nhiệt / Mật độ công suất (10 – 100%):</label>
+                                    <span id="wCurrentValue" class="text-lg font-mono font-extrabold text-sky-300">72%</span>
+                                </div>
+                                <input type="range" id="wCurrentSlider" min="10" max="100" step="1" value="72"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-indigo-400 via-sky-400 to-amber-400 accent-white">
+                            </div>
+
+                            <div>
+                                <label for="wEmissivitySelect" class="block text-sm font-semibold text-white mb-1.5">Chế độ bức xạ &amp; môi trường:</label>
+                                <select id="wEmissivitySelect"
+                                    class="w-full p-2.5 rounded-xl bg-slate-900 border border-slate-700 text-slate-200 text-xs sm:text-sm font-mono focus:outline-none focus:border-amber-400">
+                                    <option value="filament">Dây tóc / Chân không (ε ≈ 0,32 • Đèn / Nhiệt cao)</option>
+                                    <option value="inert">Khí trơ / Plasma (ε ≈ 0,40 • Hồ quang / Vòi phun)</option>
+                                    <option value="xray">Tia X / Bia quay (ε ≈ 0,36 • Tải xung electron)</option>
+                                </select>
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-amber-950/30 border border-amber-400/25 text-xs text-slate-300 space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Đỉnh bức xạ Wien (λ_max = b/T):</span>
+                                    <span id="wWienLambdaReadout" class="text-sky-300 font-bold">~1.065 nm (Gần hồng ngoại / Đỏ)</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Biên độ nóng chảy (~3.422 °C):</span>
+                                    <span id="wMeltMarginReadout" class="text-amber-300 font-bold">Còn +972 °C (Rắn bền nhiệt)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Bảng điều khiển Chế độ B: Cacbit Vonfram (WC–Co) & Mài mòn / Gia công cắt gọt -->
+                        <div id="wWcPanel" class="hidden bg-slate-950/90 p-5 rounded-2xl border border-sky-500/35 space-y-4">
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="wCobaltSlider" class="text-sm font-semibold text-white">Hàm lượng chất kết dính Coban (3 – 20% Co):</label>
+                                    <span id="wCobaltValue" class="text-xl font-mono font-extrabold text-sky-300">6% Co</span>
+                                </div>
+                                <input type="range" id="wCobaltSlider" min="3" max="20" step="1" value="6"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-indigo-400 to-amber-400 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="wLoadSlider" class="text-sm font-semibold text-white">Tải trọng cắt gọt / Va đập (10 – 100%):</label>
+                                    <span id="wLoadValue" class="text-lg font-mono font-extrabold text-amber-300">55%</span>
+                                </div>
+                                <input type="range" id="wLoadSlider" min="10" max="100" step="1" value="55"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-sky-400 via-amber-400 to-rose-500 accent-white">
+                            </div>
+
+                            <div>
+                                <div class="flex justify-between items-baseline mb-1.5">
+                                    <label for="wCutTempSlider" class="text-sm font-semibold text-white">Nhiệt độ vùng cắt (25 – 900 °C):</label>
+                                    <span id="wCutTempValue" class="text-lg font-mono font-extrabold text-yellow-300">420 °C</span>
+                                </div>
+                                <input type="range" id="wCutTempSlider" min="25" max="900" step="5" value="420"
+                                    class="w-full h-2.5 rounded-lg appearance-none cursor-pointer bg-gradient-to-r from-cyan-400 via-amber-400 to-rose-500 accent-white">
+                            </div>
+
+                            <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-800 text-xs space-y-1.5 font-mono">
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Cân bằng Độ cứng vs. Độ dai phá hủy:</span>
+                                    <span id="wWcBalanceReadout" class="text-sky-300 font-bold">Độ cứng cao • Dai chống sứt mẻ tốt</span>
+                                </div>
+                                <div class="flex justify-between">
+                                    <span class="text-slate-400">Kháng mài mòn gia công:</span>
+                                    <span id="wWcWearReadout" class="text-emerald-300 font-bold">Rất cao (Cacbit WC hạt mịn)</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <!-- Ghi chú khoa học của chế độ hiện tại -->
+                        <div id="w74LabNoteCard" class="p-4 rounded-2xl bg-slate-950/80 border border-slate-800 text-xs text-slate-300 leading-relaxed">
+                            <strong class="text-amber-300">Giới hạn nhiệt độ &amp; bức xạ Vonfram:</strong> Nhiệt độ càng tăng cao, màu phát sáng dịch từ đỏ sẫm sang vàng-trắng và bước sóng đỉnh λ_max dịch về phía bước sóng ngắn hơn, trong khi điểm nóng chảy ~3.422 °C tạo biên độ chịu nhiệt hàng đầu.
+                        </div>
+                    </div>
+
+                    <!-- Cột Canvas mô phỏng thí nghiệm -->
+                    <div class="lg:col-span-7 flex flex-col">
+                        <div class="relative flex-1 rounded-2xl bg-slate-950 border border-slate-800 overflow-hidden min-h-[380px] sm:min-h-[430px]" id="w74-lab-canvas-wrapper">
+                            <canvas id="w74LabCanvas" class="w-full h-full block"></canvas>
+                            <div class="absolute bottom-3 left-3 right-3 flex flex-wrap justify-between items-center gap-2 pointer-events-none bg-slate-950/85 backdrop-blur-md px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] font-mono">
+                                <span id="w74LabLeftTag" class="text-amber-300">CHẾ ĐỘ A: BỨC XẠ NHIỆT &amp; GIỚI HẠN 3.422 °C</span>
+                                <span id="w74LabRightTag" class="text-sky-300">MÀU PHÁT SÁNG, WIEN λ_max &amp; BIÊN ĐỘ NÓNG CHẢY</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION 5 (#applications) — 4 NHÓM ỨNG DỤNG & BÀI TRẮC NGHIỆM 3 CÂU HỎI -->
+        <section id="applications" class="scroll-mt-20 space-y-16">
+            <!-- 4 nhóm ứng dụng tiêu biểu của Vonfram -->
+            <div class="space-y-8">
+                <div>
+                    <h2 class="text-2xl sm:text-3xl font-bold text-white flex items-center gap-3">
+                        <span class="w-2 h-8 rounded-full bg-gradient-to-b from-amber-400 to-sky-400 shadow-w74-thermal"></span>
+                        4 Nhóm Ứng Dụng Tiêu Biểu Của Vonfram (W - 74)
+                    </h2>
+                    <p class="text-slate-400 text-sm sm:text-base mt-1">
+                        Từ hàng không vũ trụ &amp; nhiệt độ siêu cao đến dụng cụ cắt cacbit WC, bia phát tia X &amp; che chắn bức xạ, và điện tử / quang học / công nghiệp nặng.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-amber-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-amber-500/15 border border-amber-400/30 flex items-center justify-center text-amber-400 mb-5">
+                            <i data-lucide="rocket" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">1. Hàng Không Vũ Trụ &amp; Nhiệt Độ Siêu Cao</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Nhờ điểm nóng chảy <strong class="text-amber-300">~3.422 °C</strong> và độ bền nhiệt vượt trội, Vonfram dùng cho vòi phun động cơ tên lửa, tấm chắn nhiệt, điện cực hồ quang và chi tiết lò nhiệt độ cao.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-sky-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-sky-500/15 border border-sky-400/30 flex items-center justify-center text-sky-400 mb-5">
+                            <i data-lucide="cog" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">2. Gia Công Cơ Khí &amp; Cacbit WC</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Cacbit vonfram (<strong class="text-sky-300">WC</strong>) kết hợp chất kết dính coban (<strong class="font-mono text-amber-300">WC–Co</strong>) có độ cứng và chống mài mòn rất cao, dùng làm mũi khoan, dao phay CNC, khuôn dập và dụng cụ khai thác.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-indigo-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-indigo-500/15 border border-indigo-400/30 flex items-center justify-center text-indigo-400 mb-5">
+                            <i data-lucide="scan" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">3. Y Học, Tia X &amp; Che Chắn Bức Xạ</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Khối lượng riêng lớn (<strong class="font-mono text-sky-300">~19,25 g/cm³</strong>) và điểm nóng chảy cao giúp Vonfram làm bia quay phát tia X chẩn đoán y tế, bộ chuẩn trực và vật liệu che chắn bức xạ ion hóa.
+                        </p>
+                    </div>
+
+                    <div class="group rounded-2xl glass-card border border-slate-800 hover:border-yellow-400/60 p-6 transition-all duration-300 hover:-translate-y-1">
+                        <div class="w-12 h-12 rounded-2xl bg-yellow-500/15 border border-yellow-400/30 flex items-center justify-center text-yellow-300 mb-5">
+                            <i data-lucide="sun" class="w-6 h-6"></i>
+                        </div>
+                        <h3 class="text-lg font-bold text-white mb-2">4. Điện Tử, Quang Học &amp; Công Nghiệp Nặng</h3>
+                        <p class="text-sm text-slate-400 leading-relaxed">
+                            Dây tóc đèn chuyên dụng, vật liệu điện sắc/quang sắc trên nền oxit <strong class="font-mono text-yellow-300">WO₃</strong>, đối trọng cân bằng và hợp kim nặng tận dụng mật độ cao cùng độ ổn định hóa lý.
+                        </p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bài trắc nghiệm 3 câu hỏi về Vonfram -->
+            <div class="rounded-3xl glass-card border border-slate-800 p-6 sm:p-8">
+                <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pb-6 border-b border-slate-800">
+                    <div>
+                        <span class="text-xs font-mono text-amber-400 uppercase tracking-wider">Trắc nghiệm tương tác</span>
+                        <h3 class="text-xl sm:text-2xl font-bold text-white mt-0.5">
+                            Bài Trắc Nghiệm 3 Câu Hỏi Về Nguyên Tố Vonfram (W - 74)
+                        </h3>
+                    </div>
+                    <div class="flex items-center gap-3">
+                        <div class="px-4 py-2 rounded-xl bg-slate-950 border border-slate-800 font-mono text-sm">
+                            Điểm: <span id="w74QuizScore" class="text-amber-400 font-bold">0 / 3</span>
+                        </div>
+                        <button type="button" id="resetW74QuizBtn"
+                            class="px-3.5 py-2 rounded-xl bg-slate-800 hover:bg-slate-700 text-xs font-mono text-slate-200 transition-colors cursor-pointer">
+                            Làm lại
+                        </button>
+                    </div>
+                </div>
+
+                <div id="w74QuizContainer" class="grid grid-cols-1 lg:grid-cols-3 gap-6 pt-6">
+                    <!-- Câu hỏi được render bởi JavaScript -->
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER KHOA HỌC NGẮN GỌN BẰNG TIẾNG VIỆT -->
+    <footer class="relative z-10 border-t border-slate-800/90 bg-slate-950 mt-16 py-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-xs text-slate-400 font-mono">
+            <div class="flex items-center gap-2.5">
+                <span class="w-2.5 h-2.5 rounded-full bg-gradient-to-r from-amber-400 to-sky-400 animate-pulse"></span>
+                <span>W-74 · TUNGSTEN / VONFRAM (¹⁸⁴W ~30,67%) • NÓNG CHẢY ~3.422 °C • CACBIT WC</span>
+            </div>
+            <div class="text-slate-500 text-center sm:text-right">
+                Z = 74 • ~183,84 u • [Xe] 4f¹⁴ 5d⁴ 6s² • ~19,25 g/cm³ • Nóng chảy ~3.422 °C / Sôi ~5.555 °C
+            </div>
+        </div>
+    </footer>
+
+    <!-- MÃ JAVASCRIPT TƯƠNG TÁC -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            if (window.lucide && typeof window.lucide.createIcons === 'function') {
+                window.lucide.createIcons();
+            }
+
+            // =========================================================================
+            // 1. THẺ TUẦN HOÀN TƯƠNG TÁC W - 74
+            // Chế độ A: "Nhiệt độ cực cao & Dây tóc / Vòi phun (W⁰ / 3.422 °C)"
+            // Chế độ B: "Cacbit Vonfram WC & Hợp chất (W⁴⁺ / W⁶⁺)"
+            // =========================================================================
+            const w74PeriodicCard = document.getElementById('w74PeriodicCard');
+            const cardZ74 = document.getElementById('cardZ74');
+            const cardModeBadge74 = document.getElementById('cardModeBadge74');
+            const cardSymbolW74 = document.getElementById('cardSymbolW74');
+            const cardSub74 = document.getElementById('cardSub74');
+            const cardMeta74 = document.getElementById('cardMeta74');
+            let isThermalCard = true;
+
+            function toggleW74CardMode() {
+                isThermalCard = !isThermalCard;
+                if (isThermalCard) {
+                    w74PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-amber-400/65 shadow-w74-thermal transition-all duration-500 hover:scale-[1.02]';
+                    cardZ74.className = 'font-mono text-4xl font-extrabold text-amber-300 transition-colors';
+                    cardModeBadge74.className = 'inline-block px-2.5 py-0.5 rounded-full bg-amber-500/20 text-amber-200 font-mono text-[11px] border border-amber-400/40 transition-all';
+                    cardModeBadge74.textContent = 'Nhiệt độ cực cao & Dây tóc / Vòi phun (W⁰ / 3.422 °C)';
+                    cardSymbolW74.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-amber-200 to-sky-300 drop-shadow-[0_0_20px_rgba(245,158,11,0.65)] transition-all duration-500';
+                    cardSub74.className = 'text-xs font-mono text-amber-300 mt-1.5';
+                    cardSub74.textContent = 'Nóng chảy ~3.422 °C • Sôi ~5.555 °C • ~19,25 g/cm³';
+                    cardMeta74.className = 'text-amber-300 font-bold text-sm';
+                    cardMeta74.textContent = 'W⁰ / 3.422 °C • ¹⁸⁴W ~30,67%';
+                } else {
+                    w74PeriodicCard.className = 'relative cursor-pointer select-none w-72 sm:w-80 p-6 rounded-3xl glass-card border-2 border-sky-400/65 shadow-w74-wc transition-all duration-500 hover:scale-[1.02]';
+                    cardZ74.className = 'font-mono text-4xl font-extrabold text-sky-300 transition-colors';
+                    cardModeBadge74.className = 'inline-block px-2.5 py-0.5 rounded-full bg-sky-500/20 text-sky-200 font-mono text-[11px] border border-sky-400/40 transition-all';
+                    cardModeBadge74.textContent = 'Cacbit Vonfram WC & Hợp chất (W⁴⁺ / W⁶⁺)';
+                    cardSymbolW74.className = 'text-8xl font-extrabold tracking-tight text-transparent bg-clip-text bg-gradient-to-b from-white via-sky-200 to-yellow-300 drop-shadow-[0_0_20px_rgba(56,189,248,0.65)] transition-all duration-500';
+                    cardSub74.className = 'text-xs font-mono text-sky-300 mt-1.5';
+                    cardSub74.textContent = 'Cacbit WC siêu cứng • WO₃ / WO₄²⁻ (+6) • [Xe] 4f¹⁴ 5d⁴ 6s²';
+                    cardMeta74.className = 'text-sky-300 font-bold text-sm';
+                    cardMeta74.textContent = 'Cacbit WC & W⁴⁺ / W⁶⁺';
+                }
+            }
+
+            w74PeriodicCard.addEventListener('click', toggleW74CardMode);
+            w74PeriodicCard.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    toggleW74CardMode();
+                }
+            });
+
+
+            // =========================================================================
+            // 2. MÔ HÌNH NGUYÊN TỬ ¹⁸⁴W (74p + 110n, 6 LỚP VỎ K:2, L:8, M:18, N:32, O:12, P:2)
+            // =========================================================================
+            const atomCanvas = document.getElementById('w74AtomCanvas');
+            const aCtx = atomCanvas.getContext('2d');
+            const atomWrapper = document.getElementById('w74-atom-wrapper');
+
+            const w74PulseBtn = document.getElementById('w74PulseBtn');
+            const w74PlayPauseBtn = document.getElementById('w74PlayPauseBtn');
+            const w74PlayPauseIcon = document.getElementById('w74PlayPauseIcon');
+            const w74PlayPauseText = document.getElementById('w74PlayPauseText');
+            const w74SpeedSlider = document.getElementById('w74SpeedSlider');
+            const w74SpeedValue = document.getElementById('w74SpeedValue');
+            const toggleW74OrbitsBtn = document.getElementById('toggleW74OrbitsBtn');
+            const toggleW74OrbitsKnob = document.getElementById('toggleW74OrbitsKnob');
+            const toggleW74ValenceBtn = document.getElementById('toggleW74ValenceBtn');
+            const toggleW74ValenceKnob = document.getElementById('toggleW74ValenceKnob');
+            const toggleW743DBtn = document.getElementById('toggleW743DBtn');
+            const w74ValenceHud = document.getElementById('w74ValenceHud');
+            const w74ShellDetail = document.getElementById('w74ShellDetail');
+
+            let w74AtomPlaying = true;
+            let w74Speed = 1.0;
+            let showW74Orbits = true;
+            let showW74Valence = true;
+            let w74Is3D = true;
+            let lastW74AtomTs = 0;
+            let w74SimTime = 0;
+            let highlightedWShell = 'O';
+
+            // Phân bố electron Vonfram (Z = 74): K:2, L:8, M:18, N:32 (4f14 đầy), O:12 (5d4 hóa trị), P:2 (6s2 hóa trị) = 74
+            const w74Shells = [
+                { name: 'K', count: 2,  radiusRatio: 0.16, speed: 2.50, tiltY: 0.44, angle: 0.22 },
+                { name: 'L', count: 8,  radiusRatio: 0.30, speed: 2.00, tiltY: 0.44, angle: -0.30 },
+                { name: 'M', count: 18, radiusRatio: 0.45, speed: 1.60, tiltY: 0.44, angle: 0.42 },
+                { name: 'N', count: 32, radiusRatio: 0.61, speed: 1.25, tiltY: 0.44, angle: -0.20 },
+                { name: 'O', count: 12, radiusRatio: 0.77, speed: 0.98, tiltY: 0.44, angle: 0.34 },
+                { name: 'P', count: 2,  radiusRatio: 0.91, speed: 0.78, tiltY: 0.44, angle: -0.14 }
+            ];
+
+            const wShellInfoMap = {
+                K: '<strong class="text-amber-300 font-mono">Lớp K (n=1 • 2 e⁻ — 1s²):</strong> Lớp vỏ sát hạt nhân ¹⁸⁴W (+74 proton) bão hòa đủ 2 electron.',
+                L: '<strong class="text-amber-300 font-mono">Lớp L (n=2 • 8 e⁻ — 2s² 2p⁶):</strong> Lớp vỏ bên trong bão hòa bền vững.',
+                M: '<strong class="text-amber-300 font-mono">Lớp M (n=3 • 18 e⁻ — 3s² 3p⁶ 3d¹⁰):</strong> Lớp vỏ đầy đủ 18 electron.',
+                N: '<strong class="text-indigo-300 font-mono">Lớp N (n=4 • 32 e⁻ — Phân lớp 4f¹⁴ bão hòa):</strong> Phân lớp 4f đã lấp đầy 14 electron; khả năng chắn hạt nhân kém hiệu quả hơn góp phần tạo khối lượng riêng lớn (~19,25 g/cm³).',
+                O: '<strong class="text-sky-300 font-mono">Lớp O (n=5 • 12 e⁻ — 5s² 5p⁶ 5d⁴):</strong> Bốn electron <span class="font-mono text-sky-300">5d⁴</span> cùng cặp <span class="font-mono text-amber-300">6s²</span> tạo liên kết kim loại rất mạnh (nóng chảy <span class="font-mono text-amber-300">~3.422 °C</span>) và hóa trị tới +6 (trong <span class="font-mono text-yellow-300">WO₃ / WO₄²⁻</span>) ngay sau phân lớp <span class="font-mono text-indigo-300">4f¹⁴</span> đã lấp đầy.',
+                P: '<strong class="text-amber-300 font-mono">Lớp P (n=6 • 2 e⁻ — 6s² hóa trị):</strong> Hai electron lớp ngoài cùng kết hợp với bốn electron 5d⁴ tạo đặc trưng hóa học Nhóm 6 của Vonfram.'
+            };
+
+            document.querySelectorAll('.w-shell-btn').forEach(btn => {
+                const key = btn.getAttribute('data-w-shell');
+                const selectShell = () => {
+                    highlightedWShell = key;
+                    if (wShellInfoMap[key]) {
+                        w74ShellDetail.innerHTML = wShellInfoMap[key];
+                    }
+                };
+                btn.addEventListener('click', selectShell);
+                btn.addEventListener('mouseenter', selectShell);
+            });
+
+            // Hạt nhân W-184: 74 proton + 110 neutron = 184 nucleon
+            const w74Nucleons = [];
+            const totalW74Nucleons = 184;
+            for (let i = 0; i < totalW74Nucleons; i++) {
+                const phi = Math.acos(1 - 2 * (i + 0.5) / totalW74Nucleons);
+                const theta = Math.PI * (1 + Math.sqrt(5)) * i;
+                const rLayer = Math.cbrt((i + 1) / totalW74Nucleons);
+                w74Nucleons.push({
+                    x: Math.sin(phi) * Math.cos(theta) * rLayer,
+                    y: Math.sin(phi) * Math.sin(theta) * rLayer,
+                    z: Math.cos(phi) * rLayer,
+                    isProton: i < 74,
+                    phase: i * 0.67
+                });
+            }
+            for (let i = w74Nucleons.length - 1; i > 0; i--) {
+                const j = (i * 74 + 19) % (i + 1);
+                const tmp = w74Nucleons[i].isProton;
+                w74Nucleons[i].isProton = w74Nucleons[j].isProton;
+                w74Nucleons[j].isProton = tmp;
+            }
+
+            const w74Pulses = [];
+
+            function spawnThermalPhotonPulse(count = 16) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+                for (let k = 0; k < count; k++) {
+                    const ang = (k / count) * Math.PI * 2 + Math.random() * 0.25;
+                    w74Pulses.push({
+                        x: cx + Math.cos(ang) * maxR * 0.85,
+                        y: cy + Math.sin(ang) * maxR * 0.85 * (w74Is3D ? 0.44 : 1),
+                        vx: Math.cos(ang) * 165,
+                        vy: Math.sin(ang) * 165,
+                        angle: ang,
+                        life: 1.0,
+                        phase: k * 0.4,
+                        isAmber: k % 2 === 0
+                    });
+                }
+            }
+
+            w74PulseBtn.addEventListener('click', () => spawnThermalPhotonPulse(18));
+
+            function resizeW74AtomCanvas() {
+                const rect = atomWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                atomCanvas.width = rect.width * dpr;
+                atomCanvas.height = rect.height * dpr;
+                aCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeW74AtomCanvas);
+            resizeW74AtomCanvas();
+
+            w74PlayPauseBtn.addEventListener('click', () => {
+                w74AtomPlaying = !w74AtomPlaying;
+                w74PlayPauseIcon.setAttribute('data-lucide', w74AtomPlaying ? 'pause' : 'play');
+                w74PlayPauseText.textContent = w74AtomPlaying ? 'Tạm dừng' : 'Tiếp tục';
+                if (window.lucide) window.lucide.createIcons();
+            });
+
+            w74SpeedSlider.addEventListener('input', (e) => {
+                w74Speed = parseFloat(e.target.value);
+                w74SpeedValue.textContent = w74Speed.toFixed(1) + 'x';
+            });
+
+            toggleW74OrbitsBtn.addEventListener('click', () => {
+                showW74Orbits = !showW74Orbits;
+                toggleW74OrbitsBtn.setAttribute('aria-pressed', showW74Orbits);
+                toggleW74OrbitsBtn.classList.toggle('bg-amber-400', showW74Orbits);
+                toggleW74OrbitsBtn.classList.toggle('bg-slate-700', !showW74Orbits);
+                toggleW74OrbitsKnob.classList.toggle('translate-x-5', showW74Orbits);
+                toggleW74OrbitsKnob.classList.toggle('translate-x-0', !showW74Orbits);
+            });
+
+            toggleW74ValenceBtn.addEventListener('click', () => {
+                showW74Valence = !showW74Valence;
+                toggleW74ValenceBtn.setAttribute('aria-pressed', showW74Valence);
+                toggleW74ValenceBtn.classList.toggle('bg-sky-400', showW74Valence);
+                toggleW74ValenceBtn.classList.toggle('bg-slate-700', !showW74Valence);
+                toggleW74ValenceKnob.classList.toggle('translate-x-5', showW74Valence);
+                toggleW74ValenceKnob.classList.toggle('translate-x-0', !showW74Valence);
+                w74ValenceHud.textContent = showW74Valence
+                    ? 'HÓA TRỊ 5d⁴ & 6s² (NGOÀI 4f¹⁴) • XUNG NHIỆT & PHOTON: ĐANG BẬT'
+                    : 'HÓA TRỊ 5d⁴ & 6s² (NGOÀI 4f¹⁴) • XUNG NHIỆT & PHOTON: ĐÃ TẮT';
+                w74ValenceHud.className = showW74Valence ? 'text-sky-300' : 'text-slate-500';
+            });
+
+            toggleW743DBtn.addEventListener('click', () => {
+                w74Is3D = !w74Is3D;
+                toggleW743DBtn.textContent = w74Is3D ? 'Phép chiếu: 3D' : 'Phép chiếu: 2D';
+            });
+
+            function renderW74Atom(timestamp) {
+                if (!lastW74AtomTs) lastW74AtomTs = timestamp;
+                const dt = Math.min(0.05, (timestamp - lastW74AtomTs) / 1000);
+                lastW74AtomTs = timestamp;
+                if (w74AtomPlaying) {
+                    w74SimTime += dt * w74Speed;
+                }
+
+                const dpr = window.devicePixelRatio || 1;
+                const width = atomCanvas.width / dpr;
+                const height = atomCanvas.height / dpr;
+                const cx = width / 2;
+                const cy = height / 2;
+                const maxR = Math.min(width, height) * 0.45;
+
+                aCtx.clearRect(0, 0, width, height);
+
+                // Hiệu ứng làm nổi bật hóa trị 5d⁴ & 6s² ngoài phân lớp 4f¹⁴ bão hòa + xung nhiệt & photon
+                if (showW74Valence) {
+                    const pulse = 0.85 + 0.15 * Math.sin(timestamp * 0.0036);
+                    const aura = aCtx.createRadialGradient(cx, cy, 8, cx, cy, maxR * 0.96);
+                    aura.addColorStop(0, `rgba(245, 158, 11, ${0.18 * pulse})`);
+                    aura.addColorStop(0.58, `rgba(56, 189, 248, ${0.12 * pulse})`);
+                    aura.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                    aCtx.fillStyle = aura;
+                    aCtx.fillRect(0, 0, width, height);
+
+                    if (w74AtomPlaying && Math.random() < 0.09 * Math.min(2, w74Speed)) {
+                        const ang = Math.random() * Math.PI * 2;
+                        w74Pulses.push({
+                            x: cx + Math.cos(ang) * maxR * 0.86,
+                            y: cy + Math.sin(ang) * maxR * 0.86 * (w74Is3D ? 0.44 : 1),
+                            vx: Math.cos(ang) * 140,
+                            vy: Math.sin(ang) * 140,
+                            angle: ang,
+                            life: 1.0,
+                            phase: 0,
+                            isAmber: Math.random() > 0.45
+                        });
+                    }
+                }
+
+                for (let i = w74Pulses.length - 1; i >= 0; i--) {
+                    const p = w74Pulses[i];
+                    if (w74AtomPlaying) {
+                        p.x += p.vx * dt;
+                        p.y += p.vy * dt;
+                        p.life -= dt * 0.95;
+                        p.phase += dt * 22;
+                    }
+                    if (p.life <= 0) {
+                        w74Pulses.splice(i, 1);
+                        continue;
+                    }
+
+                    aCtx.save();
+                    aCtx.translate(p.x, p.y);
+                    aCtx.rotate(p.angle);
+                    aCtx.beginPath();
+                    for (let wx = -12; wx <= 12; wx += 2) {
+                        const wy = Math.sin(wx * 0.45 - p.phase) * 3.5;
+                        if (wx === -12) aCtx.moveTo(wx, wy);
+                        else aCtx.lineTo(wx, wy);
+                    }
+                    aCtx.strokeStyle = p.isAmber
+                        ? `rgba(245, 158, 11, ${p.life})`
+                        : `rgba(56, 189, 248, ${p.life})`;
+                    aCtx.lineWidth = 2;
+                    aCtx.shadowBlur = 10;
+                    aCtx.shadowColor = p.isAmber ? '#f59e0b' : '#38bdf8';
+                    aCtx.stroke();
+                    aCtx.restore();
+                }
+
+                const drawList = [];
+
+                w74Shells.forEach((shell, sIdx) => {
+                    const r = maxR * shell.radiusRatio;
+                    const tiltY = w74Is3D ? shell.tiltY : 1.0;
+                    const rot = w74Is3D ? shell.angle : 0;
+                    const isSelectedShell = shell.name === highlightedWShell;
+
+                    if (showW74Orbits) {
+                        aCtx.save();
+                        aCtx.translate(cx, cy);
+                        aCtx.rotate(rot);
+                        aCtx.scale(1, tiltY);
+                        aCtx.beginPath();
+                        aCtx.arc(0, 0, r, 0, Math.PI * 2);
+                        if (isSelectedShell) {
+                            aCtx.strokeStyle = 'rgba(251, 191, 36, 0.72)';
+                            aCtx.lineWidth = 2.2;
+                        } else if (sIdx === 4 || sIdx === 5) {
+                            aCtx.strokeStyle = 'rgba(56, 189, 248, 0.42)';
+                            aCtx.lineWidth = 1.6;
+                        } else if (sIdx === 3) {
+                            aCtx.strokeStyle = 'rgba(129, 140, 248, 0.32)';
+                            aCtx.lineWidth = 1.3;
+                        } else {
+                            aCtx.strokeStyle = 'rgba(148, 163, 184, 0.16)';
+                            aCtx.lineWidth = 1;
+                        }
+                        aCtx.stroke();
+                        aCtx.restore();
+                    }
+
+                    const dir = sIdx % 2 === 0 ? 1 : -1;
+                    for (let e = 0; e < shell.count; e++) {
+                        const baseAngle = (e / shell.count) * Math.PI * 2;
+                        const theta = baseAngle + w74SimTime * shell.speed * dir;
+
+                        const lx = Math.cos(theta) * r;
+                        const ly = Math.sin(theta) * r * tiltY;
+                        const rx = lx * Math.cos(rot) - ly * Math.sin(rot);
+                        const ry = lx * Math.sin(rot) + ly * Math.cos(rot);
+                        const zDepth = w74Is3D ? Math.sin(theta) * r : 4;
+
+                        // 4 electron hóa trị 5d4 trên lớp O (sIdx === 4 && e < 4), 2 electron 6s2 trên lớp P (sIdx === 5), và 14 electron 4f14 bão hòa trên lớp N (sIdx === 3 && e < 14)
+                        const is5d4 = sIdx === 4 && e < 4;
+                        const is6s2 = sIdx === 5;
+                        const is4f14 = sIdx === 3 && e < 14;
+
+                        drawList.push({
+                            type: 'electron',
+                            x: cx + rx,
+                            y: cy + ry,
+                            z: zDepth,
+                            is5d4,
+                            is6s2,
+                            is4f14,
+                            isSelectedShell
+                        });
+                    }
+                });
+
+                // Hạt nhân W-184 dao động nhiệt nhẹ tại tâm
+                const vibAmp = w74AtomPlaying ? 1.1 : 0;
+                const nVibX = Math.sin(timestamp * 0.025) * vibAmp;
+                const nVibY = Math.cos(timestamp * 0.030) * vibAmp;
+                drawList.push({
+                    type: 'nucleus',
+                    x: cx + nVibX,
+                    y: cy + nVibY,
+                    z: 0,
+                    radius: Math.max(15, maxR * 0.095)
+                });
+
+                drawList.sort((a, b) => a.z - b.z);
+
+                drawList.forEach(item => {
+                    if (item.type === 'nucleus') {
+                        const nGlow = aCtx.createRadialGradient(item.x, item.y, 2, item.x, item.y, item.radius * 2.2);
+                        nGlow.addColorStop(0, 'rgba(245, 158, 11, 0.50)');
+                        nGlow.addColorStop(0.55, 'rgba(56, 189, 248, 0.22)');
+                        nGlow.addColorStop(1, 'rgba(2, 6, 23, 0)');
+                        aCtx.fillStyle = nGlow;
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, item.radius * 2.2, 0, Math.PI * 2);
+                        aCtx.fill();
+
+                        const rotNuc = w74SimTime * 0.5;
+                        const sortedNuc = w74Nucleons.map(n => {
+                            const nx = n.x * Math.cos(rotNuc) - n.z * Math.sin(rotNuc);
+                            const nz = n.x * Math.sin(rotNuc) + n.z * Math.cos(rotNuc);
+                            return { ...n, rx: nx, rz: nz };
+                        }).sort((a, b) => a.rz - b.rz);
+
+                        sortedNuc.forEach(n => {
+                            const jx = Math.sin(timestamp * 0.02 + n.phase) * (vibAmp * 0.45);
+                            const jy = Math.cos(timestamp * 0.023 + n.phase) * (vibAmp * 0.45);
+                            const px = item.x + n.rx * item.radius + jx;
+                            const py = item.y + n.y * item.radius + jy;
+                            const pSize = Math.max(2.1, item.radius * 0.20);
+
+                            aCtx.beginPath();
+                            aCtx.arc(px, py, pSize, 0, Math.PI * 2);
+                            if (n.isProton) {
+                                aCtx.fillStyle = n.rz > 0 ? '#f59e0b' : '#b45309';
+                            } else {
+                                aCtx.fillStyle = n.rz > 0 ? '#e2e8f0' : '#64748b';
+                            }
+                            aCtx.fill();
+                        });
+                    } else {
+                        const scale = w74Is3D ? (1 + (item.z / maxR) * 0.20) : 1;
+                        const valenceActive = showW74Valence && (item.is5d4 || item.is6s2);
+                        const highlight = valenceActive || (showW74Valence && item.is4f14) || item.isSelectedShell;
+                        const eRad = Math.max(2.3, (valenceActive ? 4.8 : (highlight ? 3.8 : 2.9)) * scale);
+
+                        if (valenceActive) {
+                            aCtx.shadowBlur = 16;
+                            aCtx.shadowColor = item.is6s2 ? '#f59e0b' : '#38bdf8';
+                            aCtx.fillStyle = item.is6s2 ? '#fde68a' : '#bae6fd';
+                        } else if (highlight) {
+                            aCtx.shadowBlur = 10;
+                            aCtx.shadowColor = '#818cf8';
+                            aCtx.fillStyle = '#c7d2fe';
+                        } else {
+                            aCtx.shadowBlur = 5;
+                            aCtx.shadowColor = '#fde68a';
+                            aCtx.fillStyle = '#fef3c7';
+                        }
+
+                        aCtx.beginPath();
+                        aCtx.arc(item.x, item.y, eRad, 0, Math.PI * 2);
+                        aCtx.fill();
+                        aCtx.shadowBlur = 0;
+                    }
+                });
+
+                requestAnimationFrame(renderW74Atom);
+            }
+            requestAnimationFrame(renderW74Atom);
+
+
+            // =========================================================================
+            // 3. TAB SO SÁNH ("W⁰ [Xe] 4f¹⁴ 5d⁴ 6s²", "Cacbit Vonfram WC", "W⁶⁺ (WO₃ / WO₄²⁻)")
+            // & BIỂU ĐỒ ĐÁP ỨNG PHỔ / QUANG HỌC (200–800 nm)
+            // =========================================================================
+            const btnWTabMetal = document.getElementById('btnWTabMetal');
+            const btnWTabWc = document.getElementById('btnWTabWc');
+            const btnWTabW6 = document.getElementById('btnWTabW6');
+
+            const wStateSwatch = document.getElementById('wStateSwatch');
+            const wStateBadge = document.getElementById('wStateBadge');
+            const wStateTitle = document.getElementById('wStateTitle');
+            const wStateDesc = document.getElementById('wStateDesc');
+            const wStateHighlight = document.getElementById('wStateHighlight');
+            const wStateNote = document.getElementById('wStateNote');
+            const wSpecHoverReadout = document.getElementById('wSpecHoverReadout');
+            const wSpecModeTag = document.getElementById('wSpecModeTag');
+            const wCurveLegend = document.getElementById('wCurveLegend');
+            const wSpecCanvas = document.getElementById('wSpectrumCanvas');
+            const sCtx = wSpecCanvas.getContext('2d');
+
+            let activeWTab = 'metal'; // 'metal' | 'wc' | 'w6'
+            let wHoverWl = 440;
+
+            function syncWTabs() {
+                btnWTabMetal.className = activeWTab === 'metal'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+
+                btnWTabWc.className = activeWTab === 'wc'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+
+                btnWTabW6.className = activeWTab === 'w6'
+                    ? 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold bg-yellow-300 text-slate-950 transition-all cursor-pointer'
+                    : 'px-3.5 py-2 rounded-xl text-xs sm:text-sm font-mono font-bold text-yellow-300 hover:text-white transition-all cursor-pointer';
+            }
+
+            btnWTabMetal.addEventListener('click', () => {
+                activeWTab = 'metal';
+                syncWTabs();
+                wStateSwatch.className = 'w-6 h-6 rounded-full bg-amber-400 shadow-[0_0_16px_rgba(245,158,11,0.85)] flex-shrink-0 transition-all';
+                wStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-amber-500/15 border border-amber-400/40 text-amber-200 font-mono text-xs font-bold';
+                wStateBadge.textContent = 'W⁰ [Xe] 4f¹⁴ 5d⁴ 6s² • Nóng chảy ~3.422 °C • ~19,25 g/cm³';
+                wStateTitle.textContent = 'Kim Loại Vonfram (W⁰) — Nóng Chảy ~3.422 °C & Phát Xạ Nhiệt Mạnh';
+                wStateDesc.innerHTML = 'Vonfram nguyên chất (<strong class="text-amber-300">W⁰</strong>) giữ vững độ bền cơ học ở nhiệt độ cực cao (<strong class="font-mono text-amber-300">~3.422 °C</strong> nóng chảy, <strong class="font-mono text-yellow-300">~5.555 °C</strong> sôi), có khối lượng riêng <strong class="font-mono text-sky-300">~19,25 g/cm³</strong> và phản xạ/bức xạ mạnh qua dải khả kiến và cận hồng ngoại.';
+                wStateHighlight.textContent = 'Nóng chảy ~3.422 °C cao nhất kim loại thuần • Bền nhiệt vượt trội';
+                wStateNote.textContent = 'Trong chân không hoặc khí trơ, dây tóc và bia vonfram chịu được tải nhiệt lớn trước khi hóa hơi đáng kể.';
+                wSpecModeTag.textContent = 'Phản xạ & bức xạ W⁰ (200–800 nm)';
+                wCurveLegend.textContent = '● Đường liền: Hệ số phản xạ quang học tương đối của W⁰';
+                wCurveLegend.className = 'text-amber-300 font-bold';
+                drawWSpectrumChart();
+            });
+
+            btnWTabWc.addEventListener('click', () => {
+                activeWTab = 'wc';
+                syncWTabs();
+                wStateSwatch.className = 'w-6 h-6 rounded-full bg-sky-400 shadow-[0_0_16px_rgba(56,189,248,0.85)] flex-shrink-0 transition-all';
+                wStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-sky-500/15 border border-sky-400/40 text-sky-200 font-mono text-xs font-bold';
+                wStateBadge.textContent = 'Cacbit Vonfram WC • Độ cứng rất cao • Chống mài mòn cắt gọt';
+                wStateTitle.textContent = 'Cacbit Vonfram (WC) — Độ Cứng & Kháng Mài Mòn Vượt Trội';
+                wStateDesc.innerHTML = 'Hợp chất <strong class="text-sky-300">WC</strong> (thường liên kết bằng pha kim loại <strong class="font-mono text-amber-300">Co</strong>) có liên kết cộng hóa trị-kim loại bền chắc, độ cứng cao và khả năng chống mài mòn vượt trội trong gia công cắt gọt tốc độ cao.';
+                wStateHighlight.textContent = 'Độ cứng rất cao • Kháng mài mòn tốt • Ổn định nhiệt khi cắt gọt';
+                wStateNote.textContent = 'Đường cong tham chiếu biểu diễn phản xạ bề mặt gốm-kim loại WC–Co trên dải bước sóng 200–800 nm.';
+                wSpecModeTag.textContent = 'Đáp ứng quang học WC–Co (200–800 nm)';
+                wCurveLegend.textContent = '● Đường liền: Hệ số phản xạ tương đối của bề mặt WC–Co';
+                wCurveLegend.className = 'text-sky-300 font-bold';
+                drawWSpectrumChart();
+            });
+
+            btnWTabW6.addEventListener('click', () => {
+                activeWTab = 'w6';
+                syncWTabs();
+                wStateSwatch.className = 'w-6 h-6 rounded-full bg-yellow-300 shadow-[0_0_16px_rgba(253,224,71,0.85)] flex-shrink-0 transition-all';
+                wStateBadge.className = 'inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-yellow-500/15 border border-yellow-400/40 text-yellow-200 font-mono text-xs font-bold';
+                wStateBadge.textContent = 'W⁶⁺ (WO₃ / WO₄²⁻) • Vàng chanh / Dung dịch • Quang sắc & Điện sắc';
+                wStateTitle.textContent = 'Trạng Thái W⁶⁺ (WO₃ / WO₄²⁻) — Sắc Vàng Chanh & Hiệu Ứng Điện Sắc';
+                wStateDesc.innerHTML = 'Ở trạng thái oxi hóa <strong class="text-yellow-300">+6 (W⁶⁺)</strong>, trioxit vonfram <strong class="font-mono text-yellow-300">WO₃</strong> có màu vàng chanh đặc trưng do bờ hấp thụ nằm ở vùng tử ngoại–tím (~420–450 nm) và phản xạ/truyền ánh sáng vàng-đỏ; khi khử/chèn ion nhẹ, WO₃ thể hiện tính <strong class="text-sky-300">điện sắc và quang sắc</strong>.';
+                wStateHighlight.textContent = 'WO₃ vàng chanh do hấp thụ vùng tím/UV • Tính chất quang sắc & điện sắc';
+                wStateNote.textContent = 'Sự hấp thụ photon năng lượng cao ở bước sóng ngắn tạo nên sắc vàng đặc trưng của WO₃ và ion vonframat WO₄²⁻.';
+                wSpecModeTag.textContent = 'Phản xạ / bờ hấp thụ W⁶⁺ WO₃ (200–800 nm)';
+                wCurveLegend.textContent = '● Đường liền: Phổ phản xạ tương đối đặc trưng sắc vàng của WO₃';
+                wCurveLegend.className = 'text-yellow-300 font-bold';
+                drawWSpectrumChart();
+            });
+
+            function getWRegimeName(wl) {
+                if (wl < 380) return 'Tử ngoại (UV)';
+                if (wl <= 750) return 'Khả kiến';
+                return 'Hồng ngoại gần (NIR)';
+            }
+
+            function getWSpectralCurve(wl) {
+                if (activeWTab === 'metal') {
+                    // Phản xạ kim loại vonfram tăng dần từ vùng UV/tím sang khả kiến và cận hồng ngoại
+                    const tNorm = (wl - 200) / 600;
+                    return Math.min(1, 0.45 + 0.46 * Math.pow(tNorm, 0.72));
+                } else if (activeWTab === 'wc') {
+                    return Math.min(1, 0.42 + 0.24 * Math.sin((wl - 200) * 0.0052) + 0.14 * ((wl - 200) / 600));
+                } else {
+                    // WO3 (W6+): hấp thụ mạnh vùng UV/tím (<440 nm), phản xạ mạnh vùng vàng-đỏ-NIR (>500 nm)
+                    const edge = 1 / (1 + Math.exp(-(wl - 445) / 22));
+                    return Math.min(1, 0.12 + 0.80 * edge);
+                }
+            }
+
+            function drawWSpectrumChart() {
+                const dpr = window.devicePixelRatio || 1;
+                const rect = wSpecCanvas.getBoundingClientRect();
+                const width = rect.width || wSpecCanvas.parentElement.clientWidth - 32;
+                const height = rect.height || 240;
+                wSpecCanvas.width = width * dpr;
+                wSpecCanvas.height = height * dpr;
+                sCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+                sCtx.clearRect(0, 0, width, height);
+
+                const padL = 36;
+                const padR = 16;
+                const padT = 16;
+                const padB = 34;
+                const plotW = Math.max(40, width - padL - padR);
+                const plotH = Math.max(40, height - padT - padB);
+
+                const minWl = 200;
+                const maxWl = 800;
+                const spanWl = maxWl - minWl;
+
+                // Dải phổ 200–800 nm (UV -> Khả kiến 380–750 nm -> NIR)
+                const visGrad = sCtx.createLinearGradient(padL, 0, padL + plotW, 0);
+                visGrad.addColorStop(0.00, '#4f46e5');
+                visGrad.addColorStop(0.30, '#6366f1');
+                visGrad.addColorStop(0.42, '#38bdf8');
+                visGrad.addColorStop(0.60, '#10b981');
+                visGrad.addColorStop(0.75, '#f59e0b');
+                visGrad.addColorStop(0.90, '#ef4444');
+                visGrad.addColorStop(1.00, '#7f1d1d');
+
+                sCtx.fillStyle = visGrad;
+                sCtx.globalAlpha = 0.65;
+                sCtx.fillRect(padL, padT + plotH + 4, plotW, 7);
+                sCtx.globalAlpha = 1;
+
+                sCtx.font = '10px "JetBrains Mono", monospace';
+                sCtx.textAlign = 'center';
+                [200, 300, 380, 500, 620, 750, 800].forEach(wl => {
+                    const x = padL + ((wl - minWl) / spanWl) * plotW;
+                    sCtx.fillStyle = '#94a3b8';
+                    sCtx.fillText(`${wl}`, x, padT + plotH + 23);
+
+                    sCtx.beginPath();
+                    sCtx.moveTo(x, padT);
+                    sCtx.lineTo(x, padT + plotH);
+                    sCtx.strokeStyle = 'rgba(71, 85, 105, 0.22)';
+                    sCtx.stroke();
+                });
+
+                let strokeCol = '#f59e0b';
+                let fillCol = 'rgba(245, 158, 11, 0.18)';
+                if (activeWTab === 'wc') {
+                    strokeCol = '#38bdf8';
+                    fillCol = 'rgba(56, 189, 248, 0.18)';
+                } else if (activeWTab === 'w6') {
+                    strokeCol = '#fde047';
+                    fillCol = 'rgba(253, 224, 71, 0.18)';
+                }
+
+                sCtx.beginPath();
+                sCtx.moveTo(padL, padT + plotH);
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getWSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.lineTo(padL + plotW, padT + plotH);
+                sCtx.closePath();
+                sCtx.fillStyle = fillCol;
+                sCtx.fill();
+
+                sCtx.beginPath();
+                for (let px = 0; px <= plotW; px++) {
+                    const wl = minWl + (px / plotW) * spanWl;
+                    const y = padT + plotH * (1 - getWSpectralCurve(wl));
+                    if (px === 0) sCtx.moveTo(padL + px, y);
+                    else sCtx.lineTo(padL + px, y);
+                }
+                sCtx.strokeStyle = strokeCol;
+                sCtx.lineWidth = 2.5;
+                sCtx.stroke();
+
+                // Điểm tương tác khi di chuột (hover)
+                const hx = padL + ((wHoverWl - minWl) / spanWl) * plotW;
+                const val = getWSpectralCurve(wHoverWl);
+                const hy = padT + plotH * (1 - val);
+
+                sCtx.strokeStyle = 'rgba(248, 250, 252, 0.35)';
+                sCtx.setLineDash([3, 3]);
+                sCtx.beginPath();
+                sCtx.moveTo(hx, padT);
+                sCtx.lineTo(hx, padT + plotH);
+                sCtx.stroke();
+                sCtx.setLineDash([]);
+
+                sCtx.beginPath();
+                sCtx.arc(hx, hy, 4.5, 0, Math.PI * 2);
+                sCtx.fillStyle = strokeCol;
+                sCtx.fill();
+
+                const region = getWRegimeName(wHoverWl);
+                const metricLabel = activeWTab === 'metal'
+                    ? 'Phản xạ tương đối W⁰'
+                    : (activeWTab === 'wc' ? 'Phản xạ tương đối WC–Co' : 'Phản xạ tương đối WO₃');
+
+                let explain = '';
+                if (activeWTab === 'metal') {
+                    explain = 'W⁰ phản xạ mạnh hơn về phía bước sóng dài và cận hồng ngoại';
+                } else if (activeWTab === 'wc') {
+                    explain = 'WC–Co kết hợp độ cứng cacbit và pha liên kết kim loại bền chắc';
+                } else {
+                    explain = wHoverWl < 450
+                        ? 'Vùng bờ hấp thụ UV/tím tạo màu vàng chanh đặc trưng cho WO₃'
+                        : 'WO₃ phản xạ/truyền tốt ánh sáng vàng–đỏ và vùng hồng ngoại gần';
+                }
+
+                wSpecHoverReadout.textContent =
+                    `${Math.round(wHoverWl)} nm (${region}) • ${metricLabel}: ${Math.round(val * 100)}% • ${explain}`;
+            }
+
+            wSpecCanvas.addEventListener('mousemove', (e) => {
+                const rect = wSpecCanvas.getBoundingClientRect();
+                const padL = 36;
+                const padR = 16;
+                const plotW = Math.max(40, rect.width - padL - padR);
+                const relX = Math.min(1, Math.max(0, (e.clientX - rect.left - padL) / plotW));
+                wHoverWl = 200 + relX * 600;
+                drawWSpectrumChart();
+            });
+
+            wSpecCanvas.addEventListener('mouseleave', () => {
+                wHoverWl = activeWTab === 'w6' ? 440 : (activeWTab === 'wc' ? 540 : 620);
+                drawWSpectrumChart();
+            });
+
+            window.addEventListener('resize', drawWSpectrumChart);
+            drawWSpectrumChart();
+
+
+            // =========================================================================
+            // 4. PHÒNG THÍ NGHIỆM (CHẾ ĐỘ A: NHIỆT & BỨC XẠ 300–3.422 °C | CHẾ ĐỘ B: WC–Co)
+            // =========================================================================
+            const btnWLabA = document.getElementById('btnWLabA');
+            const btnWLabB = document.getElementById('btnWLabB');
+            const wThermalPanel = document.getElementById('wThermalPanel');
+            const wWcPanel = document.getElementById('wWcPanel');
+            const w74LabNoteCard = document.getElementById('w74LabNoteCard');
+            const w74LabLeftTag = document.getElementById('w74LabLeftTag');
+            const w74LabRightTag = document.getElementById('w74LabRightTag');
+
+            const wTempSlider = document.getElementById('wTempSlider');
+            const wTempValue = document.getElementById('wTempValue');
+            const wCurrentSlider = document.getElementById('wCurrentSlider');
+            const wCurrentValue = document.getElementById('wCurrentValue');
+            const wEmissivitySelect = document.getElementById('wEmissivitySelect');
+            const wWienLambdaReadout = document.getElementById('wWienLambdaReadout');
+            const wMeltMarginReadout = document.getElementById('wMeltMarginReadout');
+
+            const wCobaltSlider = document.getElementById('wCobaltSlider');
+            const wCobaltValue = document.getElementById('wCobaltValue');
+            const wLoadSlider = document.getElementById('wLoadSlider');
+            const wLoadValue = document.getElementById('wLoadValue');
+            const wCutTempSlider = document.getElementById('wCutTempSlider');
+            const wCutTempValue = document.getElementById('wCutTempValue');
+            const wWcBalanceReadout = document.getElementById('wWcBalanceReadout');
+            const wWcWearReadout = document.getElementById('wWcWearReadout');
+
+            const w74LabCanvas = document.getElementById('w74LabCanvas');
+            const lCtx = w74LabCanvas.getContext('2d');
+            const w74LabWrapper = document.getElementById('w74-lab-canvas-wrapper');
+
+            let currentW74LabMode = 'thermal'; // 'thermal' | 'wc'
+            let wTempC = 2450;                 // 300 .. 3422 °C
+            let wCurrentPct = 72;              // 10 .. 100 %
+            let wEmissivityMode = 'filament';  // 'filament' | 'inert' | 'xray'
+            let wCobaltPct = 6;                // 3 .. 20 % Co
+            let wLoadPct = 55;                 // 10 .. 100 %
+            let wCutTempC = 420;               // 25 .. 900 °C
+
+            function getThermalGlowColor(tempC) {
+                // Nhiệt độ càng cao, màu phát sáng chuyển từ đỏ sẫm -> cam hổ phách -> vàng sáng -> trắng ánh xanh
+                if (tempC < 650) return '#78350f';
+                if (tempC < 1100) return '#ea580c';
+                if (tempC < 1750) return '#f59e0b';
+                if (tempC < 2500) return '#fde047';
+                return '#fef9c3';
+            }
+
+            function computeWThermalMetrics() {
+                const tempK = wTempC + 273.15;
+                // Định luật dịch chuyển Wien: lambda_max (nm) = 2.897.772 nm·K / T(K)
+                const lambdaNm = Math.round(2897772 / tempK);
+                let bandDesc = 'Hồng ngoại xa / giữa';
+                if (lambdaNm < 750) bandDesc = 'Vùng khả kiến';
+                else if (lambdaNm <= 1400) bandDesc = 'Cận hồng ngoại / Đỏ-cam';
+                else if (lambdaNm <= 3000) bandDesc = 'Hồng ngoại ngắn–trung';
+
+                const meltPt = 3422;
+                const marginC = Math.round(meltPt - wTempC);
+                const glowHex = getThermalGlowColor(wTempC);
+
+                let marginStr = `Còn +${marginC} °C (Dưới ~3.422 °C)`;
+                let marginClass = 'text-amber-300 font-bold';
+                if (marginC <= 0) {
+                    marginStr = 'Đạt ngưỡng nóng chảy ~3.422 °C!';
+                    marginClass = 'text-rose-400 font-bold';
+                } else if (marginC <= 350) {
+                    marginStr = `Gần điểm nóng chảy (còn +${marginC} °C)`;
+                    marginClass = 'text-yellow-300 font-bold';
+                }
+
+                return {
+                    tempK,
+                    lambdaNm,
+                    bandDesc,
+                    marginC,
+                    marginStr,
+                    marginClass,
+                    glowHex,
+                    wienStr: `~${lambdaNm.toLocaleString('vi-VN')} nm (${bandDesc})`
+                };
+            }
+
+            function computeWWcMetrics() {
+                // Hàm lượng Co thấp (3-6%) -> độ cứng cao, kháng mài mòn cao; Co cao (12-20%) -> độ dai va đập cao hơn
+                let balanceStr = '';
+                if (wCobaltPct <= 7) {
+                    balanceStr = 'Độ cứng rất cao • Dai vừa phải';
+                } else if (wCobaltPct <= 13) {
+                    balanceStr = 'Cân bằng tốt Độ cứng & Dai va đập';
+                } else {
+                    balanceStr = 'Độ dai va đập cao • Độ cứng thấp hơn';
+                }
+
+                const wearPenalty = (wLoadPct / 100) * 0.35 + (wCutTempC / 900) * 0.35 + ((wCobaltPct - 3) / 17) * 0.2;
+                const wearScore = Math.max(0.2, Math.min(0.98, 0.96 - wearPenalty));
+                let wearStr = 'Rất cao (Kháng mài mòn vượt trội)';
+                if (wearScore < 0.45) wearStr = 'Trung bình (Tải cao / Nhiệt cắt lớn)';
+                else if (wearScore < 0.72) wearStr = 'Khá cao (Ổn định gia công)';
+
+                return { balanceStr, wearStr, wearScore };
+            }
+
+            function updateW74LabReadouts() {
+                wTempValue.textContent = `${wTempC.toLocaleString('vi-VN')} °C`;
+                wCurrentValue.textContent = `${wCurrentPct}%`;
+
+                const th = computeWThermalMetrics();
+                wWienLambdaReadout.textContent = th.wienStr;
+                wMeltMarginReadout.textContent = th.marginStr;
+                wMeltMarginReadout.className = th.marginClass;
+
+                wCobaltValue.textContent = `${wCobaltPct}% Co`;
+                wLoadValue.textContent = `${wLoadPct}%`;
+                wCutTempValue.textContent = `${wCutTempC} °C`;
+
+                const wc = computeWWcMetrics();
+                wWcBalanceReadout.textContent = wc.balanceStr;
+                wWcWearReadout.textContent = wc.wearStr;
+            }
+
+            btnWLabA.addEventListener('click', () => {
+                currentW74LabMode = 'thermal';
+                btnWLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-amber-400 text-slate-950 shadow-w74-thermal transition-all cursor-pointer';
+                btnWLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-sky-300 hover:text-white transition-all cursor-pointer';
+                wThermalPanel.classList.remove('hidden');
+                wWcPanel.classList.add('hidden');
+                w74LabNoteCard.innerHTML = '<strong class="text-amber-300">Giới hạn nhiệt độ &amp; bức xạ Vonfram:</strong> Nhiệt độ càng tăng cao, màu phát sáng dịch từ đỏ sẫm sang vàng-trắng và bước sóng đỉnh λ_max dịch về phía bước sóng ngắn hơn, trong khi điểm nóng chảy ~3.422 °C tạo biên độ chịu nhiệt hàng đầu.';
+                w74LabLeftTag.textContent = 'CHẾ ĐỘ A: BỨC XẠ NHIỆT & GIỚI HẠN 3.422 °C';
+                w74LabLeftTag.className = 'text-amber-300';
+                w74LabRightTag.textContent = 'MÀU PHÁT SÁNG, WIEN λ_max & BIÊN ĐỘ NÓNG CHẢY';
+            });
+
+            btnWLabB.addEventListener('click', () => {
+                currentW74LabMode = 'wc';
+                btnWLabB.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold bg-sky-400 text-slate-950 shadow-w74-wc transition-all cursor-pointer';
+                btnWLabA.className = 'px-4 py-2.5 rounded-xl text-xs sm:text-sm font-mono font-bold text-amber-300 hover:text-white transition-all cursor-pointer';
+                wWcPanel.classList.remove('hidden');
+                wThermalPanel.classList.add('hidden');
+                w74LabNoteCard.innerHTML = '<strong class="text-sky-300">Cacbit Vonfram (WC–Co) &amp; gia công cắt gọt:</strong> Hạt WC cứng chịu mài mòn kết hợp lớp liên kết Co dẻo dai; tăng Co giúp chống nứt gãy va đập tốt hơn nhưng làm giảm phần nào độ cứng tổng thể.';
+                w74LabLeftTag.textContent = 'CHẾ ĐỘ B: CACBIT VONFRAM (WC–Co) & CẮT GỌT';
+                w74LabLeftTag.className = 'text-sky-300';
+                w74LabRightTag.textContent = 'HẠT WC, PHA LIÊN KẾT Co & KHÁNG MÀI MÒN';
+            });
+
+            wTempSlider.addEventListener('input', (e) => {
+                wTempC = parseInt(e.target.value, 10);
+                updateW74LabReadouts();
+            });
+            wCurrentSlider.addEventListener('input', (e) => {
+                wCurrentPct = parseInt(e.target.value, 10);
+                updateW74LabReadouts();
+            });
+            wEmissivitySelect.addEventListener('change', (e) => {
+                wEmissivityMode = e.target.value;
+                updateW74LabReadouts();
+            });
+            wCobaltSlider.addEventListener('input', (e) => {
+                wCobaltPct = parseInt(e.target.value, 10);
+                updateW74LabReadouts();
+            });
+            wLoadSlider.addEventListener('input', (e) => {
+                wLoadPct = parseInt(e.target.value, 10);
+                updateW74LabReadouts();
+            });
+            wCutTempSlider.addEventListener('input', (e) => {
+                wCutTempC = parseInt(e.target.value, 10);
+                updateW74LabReadouts();
+            });
+
+            function resizeW74LabCanvas() {
+                const rect = w74LabWrapper.getBoundingClientRect();
+                const dpr = window.devicePixelRatio || 1;
+                w74LabCanvas.width = rect.width * dpr;
+                w74LabCanvas.height = rect.height * dpr;
+                lCtx.setTransform(dpr, 0, 0, dpr, 0, 0);
+            }
+            window.addEventListener('resize', resizeW74LabCanvas);
+            resizeW74LabCanvas();
+
+            function renderW74Lab(timestamp) {
+                const dpr = window.devicePixelRatio || 1;
+                const width = w74LabCanvas.width / dpr;
+                const height = w74LabCanvas.height / dpr;
+                if (width === 0 || height === 0) {
+                    requestAnimationFrame(renderW74Lab);
+                    return;
+                }
+
+                lCtx.clearRect(0, 0, width, height);
+
+                if (currentW74LabMode === 'thermal') {
+                    const th = computeWThermalMetrics();
+                    const padX = 24;
+                    const topY = 26;
+                    const boxW = Math.max(150, width - padX * 2);
+                    const boxH = Math.max(125, height - 105);
+
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(245, 158, 11, 0.42)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Dải dây tóc / mẫu vonfram phát xạ nhiệt ở tâm
+                    const pulse = 0.9 + 0.1 * Math.sin(timestamp * 0.006);
+                    const filY = topY + boxH * 0.46;
+                    const filStartX = padX + 24;
+                    const filEndX = padX + boxW - 24;
+                    const waveAmp = (wCurrentPct / 100) * 14;
+
+                    lCtx.save();
+                    lCtx.shadowBlur = Math.max(6, ((wTempC - 300) / 3122) * 26 * pulse);
+                    lCtx.shadowColor = th.glowHex;
+                    lCtx.strokeStyle = th.glowHex;
+                    lCtx.lineWidth = 4.5;
+                    lCtx.beginPath();
+                    const steps = 48;
+                    for (let i = 0; i <= steps; i++) {
+                        const f = i / steps;
+                        const px = filStartX + f * (filEndX - filStartX);
+                        const py = filY + Math.sin(f * Math.PI * 10) * waveAmp;
+                        if (i === 0) lCtx.moveTo(px, py);
+                        else lCtx.lineTo(px, py);
+                    }
+                    lCtx.stroke();
+                    lCtx.restore();
+
+                    // Thanh chỉ báo nhiệt độ so với ~3.422 °C
+                    const barY = topY + boxH - 22;
+                    const barW = boxW - 48;
+                    const frac = Math.min(1, Math.max(0.03, wTempC / 3422));
+                    lCtx.fillStyle = 'rgba(30, 41, 59, 0.95)';
+                    lCtx.beginPath();
+                    lCtx.roundRect(filStartX, barY, barW, 10, 5);
+                    lCtx.fill();
+
+                    lCtx.fillStyle = th.glowHex;
+                    lCtx.beginPath();
+                    lCtx.roundRect(filStartX, barY, barW * frac, 10, 5);
+                    lCtx.fill();
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(
+                        `T = ${wTempC.toLocaleString('vi-VN')} °C (${Math.round(th.tempK).toLocaleString('vi-VN')} K) • CHẾ ĐỘ: ${wEmissivityMode.toUpperCase()} • I: ${wCurrentPct}%`,
+                        padX,
+                        topY + boxH + 22
+                    );
+
+                    lCtx.fillStyle = '#7dd3fc';
+                    lCtx.fillText(
+                        `WIEN λ_max: ${th.wienStr.toUpperCase()}  •  ${th.marginStr.toUpperCase()}`,
+                        padX,
+                        topY + boxH + 38
+                    );
+                } else {
+                    const wc = computeWWcMetrics();
+                    const padX = 24;
+                    const topY = 26;
+                    const boxW = Math.max(150, width - padX * 2);
+                    const boxH = Math.max(125, height - 105);
+
+                    lCtx.fillStyle = 'rgba(15, 23, 42, 0.88)';
+                    lCtx.strokeStyle = 'rgba(56, 189, 248, 0.42)';
+                    lCtx.lineWidth = 1.6;
+                    lCtx.beginPath();
+                    lCtx.roundRect(padX, topY, boxW, boxH, 14);
+                    lCtx.fill();
+                    lCtx.stroke();
+
+                    // Mô phỏng vi cấu trúc hạt cacbit WC (xanh lam / bạc) trong nền liên kết Coban (hổ phách)
+                    const binderAlpha = 0.16 + ((wCobaltPct - 3) / 17) * 0.34;
+                    lCtx.fillStyle = `rgba(245, 158, 11, ${binderAlpha.toFixed(2)})`;
+                    lCtx.fillRect(padX + 10, topY + 10, boxW - 20, boxH - 20);
+
+                    const grainCols = 7;
+                    const grainRows = 3;
+                    const cellW = (boxW - 36) / grainCols;
+                    const cellH = (boxH - 36) / grainRows;
+                    const grainScale = Math.max(0.55, 0.92 - ((wCobaltPct - 3) / 17) * 0.25);
+
+                    for (let r = 0; r < grainRows; r++) {
+                        for (let c = 0; c < grainCols; c++) {
+                            const gx = padX + 18 + (c + 0.5) * cellW + Math.sin(r * 2.1 + c) * 3;
+                            const gy = topY + 18 + (r + 0.5) * cellH + Math.cos(c * 1.7 + r) * 2.5;
+                            const rad = Math.min(cellW, cellH) * 0.34 * grainScale;
+
+                            lCtx.beginPath();
+                            lCtx.arc(gx, gy, Math.max(5, rad), 0, Math.PI * 2);
+                            lCtx.fillStyle = 'rgba(56, 189, 248, 0.52)';
+                            lCtx.strokeStyle = '#bae6fd';
+                            lCtx.lineWidth = 1.2;
+                            lCtx.fill();
+                            lCtx.stroke();
+                        }
+                    }
+
+                    lCtx.font = 'bold 11px "JetBrains Mono", monospace';
+                    lCtx.textAlign = 'left';
+                    lCtx.fillStyle = '#7dd3fc';
+                    lCtx.fillText(
+                        `WC–${wCobaltPct}%Co • TẢI CẮT: ${wLoadPct}% • NHIỆT VÙNG CẮT: ${wCutTempC} °C`,
+                        padX,
+                        topY + boxH + 22
+                    );
+
+                    lCtx.fillStyle = '#fde68a';
+                    lCtx.fillText(
+                        `${wc.balanceStr.toUpperCase()}  •  MÀI MÒN: ${wc.wearStr.toUpperCase()}`,
+                        padX,
+                        topY + boxH + 38
+                    );
+                }
+
+                requestAnimationFrame(renderW74Lab);
+            }
+
+            updateW74LabReadouts();
+            requestAnimationFrame(renderW74Lab);
+
+
+            // =========================================================================
+            // 5. BÀI TRẮC NGHIỆM 3 CÂU HỎI VỀ VONFRAM (W - 74)
+            // =========================================================================
+            const w74QuizData = [
+                {
+                    question: '1. Vonfram (W, Z = 74) có cấu hình electron, khối lượng riêng và nhiệt độ nóng chảy đặc trưng nào?',
+                    options: [
+                        'Cấu hình [Xe] 4f¹⁴ 5d⁴ 6s², khối lượng riêng ~19,25 g/cm³ và nhiệt độ nóng chảy ~3.422 °C (cao nhất trong các kim loại nguyên chất)',
+                        'Cấu hình [Xe] 4f¹⁴ 5d¹⁰ 6s² 6p⁶, khối lượng riêng ~1,2 g/cm³ và nóng chảy ở 120 °C',
+                        'Cấu hình [Ar] 3d¹⁰ 4s², là kim loại kiềm nhẹ nổi trên mặt nước'
+                    ],
+                    correct: 0,
+                    explanation: 'Chính xác! Vonfram (Z = 74, ~183,84 u) có cấu hình [Xe] 4f¹⁴ 5d⁴ 6s² (K:2, L:8, M:18, N:32, O:12, P:2), khối lượng riêng ~19,25 g/cm³ và điểm nóng chảy ~3.422 °C cao nhất trong mọi kim loại nguyên chất.'
+                },
+                {
+                    question: '2. Ai là những người gắn liền với việc phát hiện axit vonframic (1781) và cô lập kim loại vonfram (1783) từ wolframite?',
+                    options: [
+                        'Carl Wilhelm Scheele (1781, cùng liên hệ với Bergman) và anh em Juan José & Fausto Elhuyar (1783)',
+                        'Antoine Lavoisier và Dmitri Mendeleev (1869)',
+                        'Ernest Rutherford và Niels Bohr (1913)'
+                    ],
+                    correct: 0,
+                    explanation: 'Đúng vậy! Scheele (1781) nghiên cứu axit vonframic từ scheelite (liên hệ Bergman), và anh em nhà Elhuyar (1783) cô lập kim loại từ wolframite; tên tungsten nghĩa là "đá nặng" còn ký hiệu W xuất phát từ wolfram.'
+                },
+                {
+                    question: '3. Trong công nghiệp và khoa học vật liệu, Vonfram và Cacbit Vonfram (WC) nổi bật ở những ứng dụng nào?',
+                    options: [
+                        'Dụng cụ cắt gọt & chống mài mòn WC–Co, chi tiết/vòi phun nhiệt độ siêu cao (~3.422 °C), bia tia X & che chắn bức xạ, và vật liệu điện sắc/quang sắc WO₃',
+                        'Chỉ dùng làm chất tạo bọt xà phòng và phân bón đạm',
+                        'Chỉ dùng làm ống dẫn khí lỏng ở nhiệt độ dưới -250 °C'
+                    ],
+                    correct: 0,
+                    explanation: 'Tuyệt vời! Vonfram và WC được ứng dụng rộng rãi trong dao cụ/khuôn mài mòn WC–Co, kết cấu chịu nhiệt độ rất cao, bia phát tia X/che chắn bức xạ và vật liệu oxit WO₃.'
+                }
+            ];
+
+            const w74QuizContainer = document.getElementById('w74QuizContainer');
+            const w74QuizScore = document.getElementById('w74QuizScore');
+            const resetW74QuizBtn = document.getElementById('resetW74QuizBtn');
+            let w74QuizAnswers = [null, null, null];
+
+            function renderW74Quiz() {
+                w74QuizContainer.innerHTML = '';
+                let score = 0;
+                w74QuizAnswers.forEach((ans, idx) => {
+                    if (ans === w74QuizData[idx].correct) score++;
+                });
+                w74QuizScore.textContent = `${score} / ${w74QuizData.length}`;
+
+                w74QuizData.forEach((q, qIdx) => {
+                    const card = document.createElement('div');
+                    card.className = 'p-5 rounded-2xl bg-slate-950/90 border border-slate-800 flex flex-col justify-between space-y-4';
+
+                    const title = document.createElement('h4');
+                    title.className = 'font-bold text-white text-sm sm:text-base leading-snug';
+                    title.textContent = q.question;
+                    card.appendChild(title);
+
+                    const optsBox = document.createElement('div');
+                    optsBox.className = 'space-y-2';
+
+                    q.options.forEach((optText, oIdx) => {
+                        const btn = document.createElement('button');
+                        btn.type = 'button';
+                        const chosen = w74QuizAnswers[qIdx];
+                        const answered = chosen !== null;
+
+                        let cls = 'w-full text-left p-3 rounded-xl border text-xs sm:text-sm transition-all cursor-pointer ';
+                        if (!answered) {
+                            cls += 'bg-slate-900/90 border-slate-800 hover:border-amber-400/60 text-slate-200';
+                        } else if (oIdx === q.correct) {
+                            cls += 'bg-emerald-950/75 border-emerald-400 text-emerald-200 font-semibold';
+                        } else if (oIdx === chosen) {
+                            cls += 'bg-rose-950/75 border-rose-500 text-rose-200';
+                        } else {
+                            cls += 'bg-slate-900/40 border-slate-800/60 text-slate-500';
+                        }
+
+                        btn.className = cls;
+                        btn.textContent = optText;
+                        btn.disabled = answered;
+                        btn.addEventListener('click', () => {
+                            w74QuizAnswers[qIdx] = oIdx;
+                            renderW74Quiz();
+                        });
+                        optsBox.appendChild(btn);
+                    });
+
+                    card.appendChild(optsBox);
+
+                    const fb = document.createElement('div');
+                    if (w74QuizAnswers[qIdx] !== null) {
+                        const ok = w74QuizAnswers[qIdx] === q.correct;
+                        fb.className = `p-3 rounded-xl text-xs leading-relaxed ${
+                            ok
+                                ? 'bg-emerald-500/10 border border-emerald-500/30 text-emerald-300'
+                                : 'bg-rose-500/10 border border-rose-500/30 text-rose-300'
+                        }`;
+                        fb.innerHTML = `<strong>${ok ? 'Chính xác!' : 'Chưa đúng!'}</strong> ${q.explanation}`;
+                    } else {
+                        fb.className = 'text-[11px] font-mono text-slate-500';
+                        fb.textContent = 'Nhấp vào một đáp án để chấm điểm tự động và xem giải thích chi tiết.';
+                    }
+                    card.appendChild(fb);
+
+                    w74QuizContainer.appendChild(card);
+                });
+            }
+
+            resetW74QuizBtn.addEventListener('click', () => {
+                w74QuizAnswers = [null, null, null];
+                renderW74Quiz();
+            });
+
+            renderW74Quiz();
+        });
+    </script>
+</body>
+</html>
